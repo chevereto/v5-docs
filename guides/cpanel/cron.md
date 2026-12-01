@@ -21,16 +21,14 @@ php-binary cli-path -C cron >/dev/null 2>&1
 
 ### Command examples
 
-<code-group>
-<code-block title="General">
-```sh
+::: code-group
+
+```sh [General]
 /usr/local/bin/ea-php82 /home/chevereto/public_html/app/bin/cli -C cron >/dev/null 2>&1
 ```
-</code-block>
 
-<code-block title="CloudLinux">
-```sh
+```sh [CloudLinux]
 /opt/alt/php82/usr/bin/php /home/chevereto/public_html/app/bin/cli -C cron >/dev/null 2>&1
 ```
-</code-block>
-</code-group>
+
+:::

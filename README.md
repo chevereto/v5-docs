@@ -1,13 +1,8 @@
 ---
-sidebar: false
-home: false
-heroImage: /logo.svg
 title: Home
-heroText: Chevereto V4 Docs
-tagline: Image and Video hosting software
-actionText: Get started →
-actionLink: /introduction/get-started/welcome
-footer: Chevereto media sharing platform
+sidebar: false
+aside: false
+editLink: false
 ---
 
 ![Chevereto](/chevereto.svg)

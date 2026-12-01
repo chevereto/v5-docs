@@ -48,23 +48,21 @@ cPanel uses root `.htaccess` file to add rules that enable to override the defau
 
 If you have PHP versioning issues make sure that the root `.htaccess` file contains the following:
 
-<code-group>
-<code-block title="Apache">
-```apacheconf
+::: code-group
+
+```apacheconf [Apache]
 <IfModule mime_module>
   AddHandler application/x-httpd-ea-php82 .php
 </IfModule>
 ```
-</code-block>
 
-<code-block title="LiteSpeed">
-```apacheconf
+```apacheconf [LiteSpeed]
 <IfModule mime_module>
   AddHandler application/x-httpd-ea-php82___lsphp .php
 </IfModule>
 ```
-</code-block>
-</code-group>
+
+:::
 
 Note that the configuration in your system may vary. Double-check with your service provider.
 

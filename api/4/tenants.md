@@ -20,19 +20,17 @@ X-Signature: your_hmac_sha256_signature
 
 Generate the signature by hashing the raw request body (as a string) with `CHEVERETO_TENANTS_API_REQUEST_SECRET` using HMAC SHA256. The output must be in hexadecimal format.
 
-<code-group>
-<code-block title="PHP">
-```php
+::: code-group
+
+```php [PHP]
 $signature = hash_hmac('sha256', $body, 'your_request_secret');
 ```
-</code-block>
 
-<code-block title="Shell">
-```sh
+```sh [Shell]
 echo -n 'body string' | openssl dgst -sha256 -hmac 'your_request_secret' -r | awk '{print $1}'
 ```
-</code-block>
-</code-group>
+
+:::
 
 ## `/_/api/4/auth/verify`
 

@@ -20,21 +20,19 @@ Where:
 
 Command invocation vary depending on the system context, here samples for Debian and Docker:
 
-<code-group>
-<code-block title="Debian">
-```sh
+::: code-group
+
+```sh [Debian]
 sudo -u www-data app/bin/cli -C <command> <options>
 ```
-</code-block>
 
-<code-block title="Docker">
-```sh
+```sh [Docker]
 docker exec -it --user www-data \
     container_name \
     app/bin/cli -C <command> <options>
 ```
-</code-block>
-</code-group>
+
+:::
 
 ### Bulk importer
 
