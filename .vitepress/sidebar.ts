@@ -104,7 +104,7 @@ export const structure: Record<string, Record<string, string>> = {
   },
 
   guides: {
-    'README.md': 'Introduction',
+    'README.md': 'Installation guides',
     'docker/': 'Docker',
     'server/': 'Install on Server',
     'cpanel/': 'Install on cPanel',
