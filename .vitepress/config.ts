@@ -58,11 +58,11 @@ export default defineConfig({
       {},
       "(function(){var p=location.pathname,c=p.replace(/\\/index\\.html$/,'/').replace(/\\.html$/,'');if(c!==p)history.replaceState(null,'',c+location.search+location.hash)})()",
     ],
-    ['script', { async: '', src: 'https://www.googletagmanager.com/gtag/js?id=G-66RGXZE185' }],
+    ['script', { async: '', src: 'https://www.googletagmanager.com/gtag/js?id=G-2087KH8870' }],
     [
       'script',
       {},
-      "window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());\ngtag('config', 'G-66RGXZE185');",
+      "window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());\ngtag('config', 'G-2087KH8870');",
     ],
   ],
 
