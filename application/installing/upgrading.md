@@ -2,7 +2,7 @@
 
 This process is for upgrading to Chevereto V5 from **Older Chevereto versions**.
 
-Review [Chevereto V5 vs V4](../../introduction/changelog/welcome-back.md#chevereto-v5-vs-v4) comparison tables for a better understanding of changes in V5.
+Review [Welcome back](../../introduction/changelog/welcome-back.md) for a better understanding of changes in V5.
 
 ## Requirements
 

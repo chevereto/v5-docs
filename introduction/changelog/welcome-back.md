@@ -4,6 +4,10 @@ Have used Chevereto before? That's awesome!
 
 We have prepared a short summary in what you can expect coming from older versions of the software.
 
+## From Chevereto V4
+
+Chevereto V5 maintains compatibility with V4 settings and CRON setup. Users coming from V4 will experience improved performance, new features, and continued support for existing configurations.
+
 ## From Chevereto V3
 
 [V3.X releases](https://releases.chevereto.com/3.X/)
