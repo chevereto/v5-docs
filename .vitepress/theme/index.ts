@@ -6,7 +6,7 @@ import './custom.css'
 
 const heroChecks = [
   { label: 'Multi-user', link: '/application/features/users' },
-  { label: 'Multi-tenant', link: '/application/configuration/multitenancy' },
+  { label: 'Multi-tenant', link: '/application/features/tenants' },
   { label: 'Multi-storage', link: '/application/features/storage' },
   { label: 'Multi-language', link: '/application/features/languages' },
   { label: 'Multi-provider login', link: '/application/features/login-providers' },

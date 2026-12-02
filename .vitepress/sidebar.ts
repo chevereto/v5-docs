@@ -46,8 +46,8 @@ export const structure: Record<string, Record<string, string>> = {
 
   application: {
     'installing/': 'Installing & Updating',
-    'configuration/': 'Configuration',
     'features/': 'Features',
+    'configuration/': 'Configuration',
     'stack/': 'Stack',
     'reference/': 'Reference',
   },
@@ -62,7 +62,9 @@ export const structure: Record<string, Record<string, string>> = {
     'multitenancy.md': 'Multitenancy',
   },
   'application/features': {
+    'README.md': 'Overview',
     'users.md': 'Multi-user',
+    'tenants.md': 'Multi-tenant',
     'storage.md': 'Multi-storage',
     'languages.md': 'Multi-language',
     'login-providers.md': 'Multi-provider login',
