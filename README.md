@@ -36,11 +36,11 @@ features:
     details: Coming from Chevereto V4 or V3? Move to the latest version and see what changed.
     link: /application/installing/upgrading
     linkText: Upgrading guide
-  - icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 7.7c0-.6-.4-1.2-.8-1.5l-6.3-3.9a1.72 1.72 0 0 0-1.7 0l-10.3 6c-.5.2-.9.8-.9 1.4v6.6c0 .5.4 1.2.8 1.5l6.3 3.9a1.72 1.72 0 0 0 1.7 0l10.3-6c.5-.3.9-1 .9-1.5Z"/><path d="M10 21.9V14L2.1 9.1"/><path d="m10 14 11.9-6.9"/><path d="M14 19.8v-8.1"/><path d="M18 17.5V9.4"/></svg>'
-    title: Docker ready
-    details: Spin up a production-grade stack with our official Docker images and guides.
-    link: /guides/docker/
-    linkText: Docker guide
+  - icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg>'
+    title: Configure
+    details: Tune system settings with environment variables or the app/env.php file.
+    link: /application/configuration/configuring
+    linkText: Configuration docs
   - icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>'
     title: Make it yours
     details: Customize themes, routes and languages to match your brand and audience.
@@ -58,6 +58,52 @@ features:
 ![Chevereto screen](./src/screens/user-listing-selected.webp)
 
 </div>
+
+<section class="home-guides">
+<div class="home-guides-intro">
+<p class="home-guides-eyebrow">Guides</p>
+<p class="home-guides-heading">Install it your way</p>
+<p class="home-guides-lead">Step-by-step guides to deploy Chevereto on Docker, a VPS or managed hosting with cPanel and Plesk.</p>
+<a class="home-guides-all" href="/guides/">Browse all guides</a>
+</div>
+<div class="home-guides-list">
+<a class="home-guide" href="/guides/docker/">
+<span class="home-guide-text">
+<span class="home-guide-title">Docker</span>
+<span class="home-guide-details">Deploy and maintain multiple Chevereto websites with automatic sub-domains and HTTPS.</span>
+</span>
+<svg class="home-guide-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</a>
+<a class="home-guide" href="/guides/docker/pure-docker">
+<span class="home-guide-text">
+<span class="home-guide-title">Pure Docker</span>
+<span class="home-guide-details">The most basic way to run Chevereto as a plain Docker container.</span>
+</span>
+<svg class="home-guide-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</a>
+<a class="home-guide" href="/guides/server/vps">
+<span class="home-guide-text">
+<span class="home-guide-title">VPS</span>
+<span class="home-guide-details">Bash scripts to provision and install Chevereto on any virtual private server.</span>
+</span>
+<svg class="home-guide-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</a>
+<a class="home-guide" href="/guides/cpanel/">
+<span class="home-guide-text">
+<span class="home-guide-title">cPanel</span>
+<span class="home-guide-details">Install on managed hosting using the cPanel interface, no tech knowledge required.</span>
+</span>
+<svg class="home-guide-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</a>
+<a class="home-guide" href="/guides/plesk/">
+<span class="home-guide-text">
+<span class="home-guide-title">Plesk</span>
+<span class="home-guide-details">Install on managed hosting using the Plesk interface, no tech knowledge required.</span>
+</span>
+<svg class="home-guide-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</a>
+</div>
+</section>
 
 <div class="home-cards">
 
