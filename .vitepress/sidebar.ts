@@ -54,7 +54,6 @@ export const structure: Record<string, Record<string, string>> = {
     'installation.md': 'Installation',
     'updating.md': 'Updating',
     'upgrading.md': 'Upgrading',
-    'from-free.md': 'From free',
   },
   'application/configuration': {
     'configuring.md': 'Configuring',
