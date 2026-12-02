@@ -1,17 +1,10 @@
 # MySQL Server
 
-| Version | MySQL  | MariaDB |
-| ------- | ------ | ------- |
-| 4.5     | 8.0.1  | 10.2.2  |
-| 4.4     | 8.0.1  | 10.2.2  |
-| 4.3     | 8.0.1  | 10.2.2  |
-| 4.2     | 8.0.1  | 10.2.2  |
-| 4.1     | 5.7; 8 | 10      |
-| 4.0     | 5.7; 8 | 10      |
+| Version | MySQL | MariaDB |
+| ------- | ----- | ------- |
+| 5.0     | 8.0.1 | 10.2.2  |
 
-Chevereto support both MySQL/MariaDB database servers but we refer indistinctly as **MySQL**.
-
-Chevereto V4 rely in a [RDBMS](https://en.wikipedia.org/wiki/Relational_database) provided by a MySQL server.
+Chevereto V5 support both MySQL/MariaDB database servers but we refer indistinctly as **MySQL**. The system relies in a [RDBMS](https://en.wikipedia.org/wiki/Relational_database) provided by a MySQL server.
 
 ## Resources
 

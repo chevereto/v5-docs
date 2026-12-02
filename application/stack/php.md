@@ -2,16 +2,11 @@
 
 | Chevereto Version | PHP Version(s) |
 | ----------------- | -------------- |
-| 4.5               | 8.2, 8.3       |
-| 4.4               | 8.1, 8.2       |
-| 4.3               | 8.1, 8.2       |
-| 4.2               | 8.1, 8.2       |
-| 4.1               | 8.0, 8.1       |
-| 4.0               | 8.0, 8.1       |
+| 5.0               | 8.3, 8.4       |
 
 > **Note:** PHP versions explicitly listed in the table above are officially supported. Using any other PHP version may result in unexpected behavior or compatibility issues.
 
-Chevereto V4 is [PHP](https://php.net/) software, it has been designed using:
+Chevereto V5 is [PHP](https://php.net/) software, it has been designed using:
 
 * [Chevere](https://chevere.org/) packages
 * [PHP packages](https://deb.sury.org/) from Ondřej Surý.

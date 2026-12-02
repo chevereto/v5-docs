@@ -1,25 +1,32 @@
 # Upgrading
 
-This process is for upgrading to Chevereto V4 from **Chevereto V3.20** (previous major release). Check [Upgrading Free](./from-free.md) if you need to upgrade from a free edition.
+This process is for upgrading to Chevereto V5 from **Older Chevereto versions**.
 
-Review [Chevereto V4 vs V3](../../introduction/changelog/welcome-back.md#chevereto-v4-vs-v3) comparison tables for a better understanding of changes in V4.
+Review [Chevereto V5 vs V4](../../introduction/changelog/welcome-back.md#chevereto-v5-vs-v4) comparison tables for a better understanding of changes in V5.
 
 ## Requirements
 
-* Existing installation running Chevereto V3.20
-* Backup for the existing previous installation (optional, recommended)
+* Existing installation running Chevereto
+* Backup for the existing installation (optional) <Badge type="tip" text="recommended" />
 
-## Upgrade to V4
+## Upgrade using Docker
 
-Upgrade to Chevereto V4 is performed by overriding the previous software files with the new files provided by Chevereto V4.
+For Docker users the upgrade process is the same as the [update process](updating.md#docker). No additional steps are required beyond what is described there.
+
+## Manual upgrade
+
+Upgrade to Chevereto V5 is performed by overriding the previous software files with the new files provided by Chevereto V5.
 
 Follow these step:
 
-* Remove `app/vendor` from your Chevereto V3 installation
-* Override Chevereto V3 files with Chevereto V4 files
-* Switch to PHP 8
-* Create [app/env.php](../configuration/configuring.md#using-appenvphp) (see remark below)
+* Remove `app/vendor` from your old Chevereto installation
+* Override old Chevereto files with Chevereto V5 files
+* Switch to PHP 8.3 / PHP 8.4
 * Proceed with [database migrate](updating.md#database-migrate)
+
+## From V3
+
+If you are updating from V3 you will require to update the application settings and CRON.
 
 ### Application settings
 

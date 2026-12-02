@@ -24,7 +24,7 @@ $enabledProviders = Login::getProviders('enabled');
 
 ## Using PsySH
 
-PsySH comes included with Chevereto V4, run the following command to start the REPL environment.
+PsySH comes included with Chevereto V5, run the following command to start the REPL environment.
 
 ```sh
 app/bin/repl
