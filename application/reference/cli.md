@@ -474,6 +474,8 @@ app/bin/tenants -C jobs:worker --id 1 --verbose
 
 ```
 
+When running for all tenants, a failed tenant job is logged and the worker continues with the next tenant. Database and Redis errors stop the worker.
+
 | Option  | Description                       |
 | ------- | --------------------------------- |
 | id      | (optional) Tenant id              |
