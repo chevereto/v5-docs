@@ -135,8 +135,8 @@ export const structure: Record<string, Record<string, string>> = {
   },
 }
 
-/** Top-level sections that get a nav entry (guides keeps its sidebar but stays out of the nav). */
-export const navSections = ['introduction', 'application', 'developer', 'api']
+/** Top-level sections that get a nav entry. */
+export const navSections = ['introduction', 'application', 'developer', 'api', 'guides']
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const ignored = new Set(['node_modules', 'public', 'src'])
