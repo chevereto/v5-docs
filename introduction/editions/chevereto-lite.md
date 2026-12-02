@@ -2,8 +2,8 @@
 
 Chevereto Lite Edition is a lightweight, affordable media-sharing solution designed for communities of all types. It provides a simple and secure way to share and organize media within trusted groups.
 
-::: tip Get Chevereto Lite
-This Chevereto edition is available for purchase at [chevereto.com/pricing](https://chevereto.com/pricing).
+::: info Not available
+This Chevereto edition is no longer available for purchase.
 :::
 
 ## Key features
