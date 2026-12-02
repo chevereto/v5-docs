@@ -19,7 +19,7 @@ Upload and share the following media types from device file browser, drag and dr
 * video/mp4
 * video/webm
 
-## Uploading features
+## Uploading
 
 * Image & Video uploads
 * AVIF JXL JPEG PNG BMP GIF WEBP MOV MP4 WEBM
@@ -65,7 +65,7 @@ Upload and share the following media types from device file browser, drag and dr
 | OpenStack Swift       |   –   |   –   |   ✅   |
 | Backblaze B2 (legacy) |   –   |   –   |   ✅   |
 
-## Content features
+## Content
 
 * Listing viewer
 * Dedicated Media, Album, Tags & Users listings
@@ -75,7 +75,7 @@ Upload and share the following media types from device file browser, drag and dr
 * Configure album listing requirement
 * Configure listing columns per device (mobile, tablet, etc.)
 
-## Organization features
+## Organization
 
 * User defined Tags
 * Albums & Sub-albums (nested)
@@ -83,7 +83,7 @@ Upload and share the following media types from device file browser, drag and dr
 * Search
 * Explore & Discovery
 
-## Tags features
+## Tags
 
 * On-the-fly tag creation
 * Tag description
@@ -93,7 +93,7 @@ Upload and share the following media types from device file browser, drag and dr
 * Top tags
 * EXIF camera model auto-tagging
 
-## Album features
+## Album
 
 * Nested albums (breadcrumbs)
 * Album cover image
@@ -102,7 +102,7 @@ Upload and share the following media types from device file browser, drag and dr
 * Album description
 * Liked albums listing
 
-## Sharing features
+## Sharing
 
 * Direct link sharing
 * Sharing button
@@ -114,7 +114,7 @@ Upload and share the following media types from device file browser, drag and dr
 * Download links for files
 * Native device sharing (Web Share API)
 
-## User features
+## User
 
 * Multi-user support
 * User profiles
@@ -126,7 +126,7 @@ Upload and share the following media types from device file browser, drag and dr
 * User avatars (circle style)
 * Login last seen tracking
 
-## Social features
+## Social
 
 * Call-to-action album buttons
 * Random button
@@ -138,7 +138,7 @@ Upload and share the following media types from device file browser, drag and dr
 | Followers       |   –   |   ✅   |   ✅   |
 | Likes           |   –   |   ✅   |   ✅   |
 
-## Security features
+## Security
 
 * Two-Factor Authentication (2FA)
 * Encrypt secrets
@@ -156,7 +156,7 @@ Upload and share the following media types from device file browser, drag and dr
 | IP banning |   –   |   –   |   ✅   |
 | Stop words |   –   |   –   |   ✅   |
 
-## Admin features
+## Admin
 
 * Album creation on behalf of users
 * Dashboard (admin UI)
@@ -262,7 +262,7 @@ Upload and share the following media types from device file browser, drag and dr
 | Cookie law compliance                                                                       |   –   |   –   |   ✅   |
 | Flood protection                                                                            |   –   |   –   |   ✅   |
 
-## System features
+## System
 
 * Multitenancy support (Tenants API, Tenants CLI)
 * Image handling using GD or ImageMagick
@@ -287,7 +287,8 @@ Upload and share the following media types from device file browser, drag and dr
 
 ## System tooling support
 
-* ExifTool
-* ExifTran
-* ffmpeg
-* ImageMagick
+* [FFmpeg](https://www.ffmpeg.org)
+* [libvips](https://www.libvips.org)
+* [ImageMagick](https://imagemagick.org)
+* [ExifTool](https://exiftool.org)
+* [exiftran](https://github.com/kraxel/fbida/blob/master/exiftran.c)
