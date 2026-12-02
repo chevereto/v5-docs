@@ -1,10 +1,21 @@
 import { defineConfig } from 'vitepress'
 import { nav, sidebar } from './sidebar'
 
+const SITE_URL = 'https://v5-docs.chevereto.com'
+
 export default defineConfig({
   title: 'Chevereto V5 Docs',
   description: 'Image and Video hosting software',
   lang: 'en-US',
+
+  // Serve and link pages without the `.html` suffix (GitHub Pages resolves `/foo` to `foo.html`).
+  cleanUrls: true,
+
+  // Point search engines at the clean URL of every page.
+  transformHead: ({ pageData }) => {
+    const path = pageData.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
+    return [['link', { rel: 'canonical', href: `${SITE_URL}/${path}` }]]
+  },
 
   // Content lives at the repo root; keep repo-only files out of the site.
   srcExclude: ['LICENSE', '**/node_modules/**'],
@@ -41,6 +52,12 @@ export default defineConfig({
     ['link', { rel: 'manifest', href: '/manifest.json' }],
     ['meta', { name: 'theme-color', content: '#006edb' }],
     ['meta', { name: 'msapplication-TileColor', content: '#000000' }],
+    // GitHub Pages can't issue server redirects: rewrite legacy `*.html` URLs before the app boots.
+    [
+      'script',
+      {},
+      "(function(){var p=location.pathname,c=p.replace(/\\/index\\.html$/,'/').replace(/\\.html$/,'');if(c!==p)history.replaceState(null,'',c+location.search+location.hash)})()",
+    ],
     ['script', { async: '', src: 'https://www.googletagmanager.com/gtag/js?id=G-66RGXZE185' }],
     [
       'script',
