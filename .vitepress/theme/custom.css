@@ -66,6 +66,114 @@
   }
 }
 
+/* Hand-drawn underline for "your rules" in the hero text */
+.VPHero .hand-underline {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.VPHero .hand-underline::after {
+  content: '';
+  position: absolute;
+  left: -0.04em;
+  right: -0.04em;
+  bottom: -0.16em;
+  height: 0.32em;
+  background: var(--vp-home-hero-name-background);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 24' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='black' stroke-linecap='round'%3E%3Cpath d='M4 15C70 7 170 4 296 8' stroke-width='5'/%3E%3Cpath d='M36 20C110 14 200 12 268 15' stroke-width='3'/%3E%3C/g%3E%3C/svg%3E") no-repeat center / 100% 100%;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 24' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='black' stroke-linecap='round'%3E%3Cpath d='M4 15C70 7 170 4 296 8' stroke-width='5'/%3E%3Cpath d='M36 20C110 14 200 12 268 15' stroke-width='3'/%3E%3C/g%3E%3C/svg%3E") no-repeat center / 100% 100%;
+  pointer-events: none;
+  animation: hand-underline-draw 0.9s cubic-bezier(0.65, 0, 0.35, 1) 0.3s both;
+}
+
+@keyframes hand-underline-draw {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .VPHero .hand-underline::after {
+    animation: none;
+  }
+}
+
+.VPHero .tagline {
+  font-size: 16px;
+  line-height: 26px;
+}
+
+@media (min-width: 640px) {
+  .VPHero .tagline {
+    font-size: 18px;
+    line-height: 28px;
+  }
+}
+
+@media (min-width: 960px) {
+  .VPHero .tagline {
+    font-size: 20px;
+    line-height: 32px;
+  }
+}
+
+/* Narrow desktops: the text sits beside the icon but the column is tight,
+   so scale the hero text down a notch to keep it clear of the icon. */
+@media (min-width: 960px) and (max-width: 1151px) {
+  .VPHero .text {
+    max-width: 500px;
+    font-size: 48px;
+    line-height: 56px;
+  }
+
+  .VPHero .tagline {
+    max-width: 500px;
+    font-size: 18px;
+    line-height: 28px;
+  }
+}
+
+/* Hero checkmarks below the CTA */
+.hero-checks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 20px;
+  margin: 0;
+  padding: 24px 0 0;
+  list-style: none;
+}
+
+@media (min-width: 960px) {
+  .hero-checks {
+    justify-content: flex-start;
+  }
+}
+
+.hero-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--vp-c-text-2);
+}
+
+.hero-check-icon {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  padding: 3px;
+  border-radius: 50%;
+  color: var(--vp-c-brand-1);
+  background-color: var(--vp-c-brand-soft);
+}
+
 .VPFeature {
   transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;
 }

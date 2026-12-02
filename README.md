@@ -4,7 +4,7 @@ layout: home
 
 hero:
   name: Chevereto
-  text: Your media, your server, your rules
+  text: Your media, your server, <span class="hand-underline">your rules</span>
   tagline: Mature, robust self-hosted image & video sharing platform. Build and run a media-sharing website on your own terms. No platform restrictions, no shutdowns.
   image:
     src: /logo.svg
@@ -14,16 +14,13 @@ hero:
       text: Get started
       link: /introduction/get-started/welcome
     - theme: alt
-      text: Install
-      link: /application/installing/installation
-    - theme: alt
       text: Try Cloud
       link: https://cloud.chevereto.com
 
 features:
   - icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg>'
     title: Install anywhere
-    details: Minimal system requirements. Run it on Docker, a VPS, cPanel or Plesk — it runs on any server.
+    details: Minimal system requirements. Run it on Docker, a VPS, cPanel or Plesk. It runs on any server.
     link: /application/installing/installation
     linkText: Installation docs
   - icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>'
