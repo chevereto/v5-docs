@@ -24,11 +24,11 @@ php-binary cli-path -C cron >/dev/null 2>&1
 ::: code-group
 
 ```sh [General]
-/usr/local/bin/ea-php82 /home/chevereto/public_html/app/bin/cli -C cron >/dev/null 2>&1
+/usr/local/bin/ea-php83 /home/chevereto/public_html/app/bin/cli -C cron >/dev/null 2>&1
 ```
 
 ```sh [CloudLinux]
-/opt/alt/php82/usr/bin/php /home/chevereto/public_html/app/bin/cli -C cron >/dev/null 2>&1
+/opt/alt/php83/usr/bin/php /home/chevereto/public_html/app/bin/cli -C cron >/dev/null 2>&1
 ```
 
 :::
