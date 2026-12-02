@@ -10,20 +10,21 @@ Consider to contribute to this documentation with alternative cron setup alterna
 
 A cron is system in which a command is executed in a regular basis, this way Chevereto can perform operations in the background without user intervention.
 
-| Job                   | Purpose                                                      |
-| --------------------- | ------------------------------------------------------------ |
-| checkForNews          | Check for news about Chevereto                               |
-| checkForUpdates       | Check for available Chevereto updates                        |
-| checkHtaccess         | Check the integrity of the `.htaccess` files                 |
-| cleanUnconfirmedUsers | Clears records for users which never confirmed their account |
-| deleteExpiredImages   | Deletes files set to expire at a certain date                |
-| removeDeleteLog       | Removes the old delete log entries                           |
-| storageDelete         | Delete files queued to removal                               |
-| deleteExpiredUploads  | Deletes orphan/abandoned chunked uploads                     |
+The cron runs the following jobs:
+
+* **checkForNews**: Check for news about Chevereto
+* **checkForUpdates**: Check for available Chevereto updates
+* **checkHtaccess**: Check the integrity of the `.htaccess` files
+* **cleanUnconfirmedUsers**: Clears records for users which never confirmed their account
+* **deleteExpiredConfirmations**: Removes the expired confirmations
+* **deleteExpiredImages**: Deletes files set to expire at a certain date
+* **removeDeleteLog**: Removes the old delete log entries
+* **storageDelete**: Delete files queued to removal
+* **deleteExpiredUploads**: Deletes orphan/abandoned chunked uploads
 
 ## Troubleshoot
 
-::: tip
+::: tip CRON reference
 Refer to your system documentation and/or administrator for the best strategy when running Chevereto's cron requirements.
 :::
 
