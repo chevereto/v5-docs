@@ -123,10 +123,14 @@
   pointer-events: none;
 }
 
-@media (min-width: 960px) {
+@media (min-width: 768px) {
   .home-guides {
-    grid-template-columns: 2fr 3fr;
-    gap: 64px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .home-guides-intro {
+    padding-right: 48px;
   }
 }
 
@@ -162,6 +166,50 @@
   font-size: 17px;
   line-height: 1.65;
   color: var(--vp-c-text-2);
+}
+
+.vp-doc .home-guides-lead+.home-guides-lead {
+  margin-top: 12px;
+}
+
+.home-guides-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.vp-doc a.home-guides-btn {
+  display: inline-block;
+  padding: 0 20px;
+  border: 1px solid var(--vp-button-alt-border);
+  border-radius: 20px;
+  line-height: 38px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--vp-button-alt-text);
+  background-color: var(--vp-button-alt-bg);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.25s, border-color 0.25s, background-color 0.25s;
+}
+
+.vp-doc a.home-guides-btn:hover {
+  border-color: var(--vp-button-alt-hover-border);
+  color: var(--vp-button-alt-hover-text);
+  background-color: var(--vp-button-alt-hover-bg);
+}
+
+.vp-doc a.home-guides-btn--brand {
+  border-color: var(--vp-button-brand-border);
+  color: var(--vp-button-brand-text);
+  background-color: var(--vp-button-brand-bg);
+}
+
+.vp-doc a.home-guides-btn--brand:hover {
+  border-color: var(--vp-button-brand-hover-border);
+  color: var(--vp-button-brand-hover-text);
+  background-color: var(--vp-button-brand-hover-bg);
 }
 
 .vp-doc .home-guides-all {
@@ -248,7 +296,7 @@
 
 @media (min-width: 768px) {
   .home-cards {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 

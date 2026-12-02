@@ -5,7 +5,7 @@ layout: home
 hero:
   name: Chevereto
   text: Your media, your server, your rules
-  tagline: Robust, self-hosted image & video sharing platform. Build and run a media-sharing website on your own terms. No platform restrictions, no shutdowns.
+  tagline: Mature, robust self-hosted image & video sharing platform. Build and run a media-sharing website on your own terms. No platform restrictions, no shutdowns.
   image:
     src: /logo.svg
     alt: Chevereto
@@ -61,44 +61,41 @@ features:
 
 <section class="home-guides">
 <div class="home-guides-intro">
-<p class="home-guides-eyebrow">Guides</p>
-<p class="home-guides-heading">Install it your way</p>
-<p class="home-guides-lead">Step-by-step guides to deploy Chevereto on Docker, a VPS or managed hosting with cPanel and Plesk.</p>
-<a class="home-guides-all" href="/guides/">Browse all guides</a>
+<p class="home-guides-eyebrow">Reference</p>
+<p class="home-guides-heading">Under the hood</p>
+<p class="home-guides-lead">Technical reference for the command line, encryption, error handling and security.</p>
+<p class="home-guides-lead">Need something tailored? We build custom features, integrations and themes, and we can take care of your installation for you.</p>
+<div class="home-guides-actions">
+<a class="home-guides-btn home-guides-btn--brand" href="https://chevereto.com/contact">Get customizations</a>
+<a class="home-guides-btn" href="https://chevereto.com/panel/support">Extra support</a>
+</div>
 </div>
 <div class="home-guides-list">
-<a class="home-guide" href="/guides/docker/">
+<a class="home-guide" href="/application/reference/cli">
 <span class="home-guide-text">
-<span class="home-guide-title">Docker</span>
-<span class="home-guide-details">Deploy and maintain multiple Chevereto websites with automatic sub-domains and HTTPS.</span>
+<span class="home-guide-title">CLI</span>
+<span class="home-guide-details">Run application tasks from the command line, including multi-tenant mode.</span>
 </span>
 <svg class="home-guide-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
 </a>
-<a class="home-guide" href="/guides/docker/pure-docker">
+<a class="home-guide" href="/application/reference/encryption">
 <span class="home-guide-text">
-<span class="home-guide-title">Pure Docker</span>
-<span class="home-guide-details">The most basic way to run Chevereto as a plain Docker container.</span>
+<span class="home-guide-title">Encryption</span>
+<span class="home-guide-details">How secrets and sensitive data are encrypted in the database with ChaCha20.</span>
 </span>
 <svg class="home-guide-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
 </a>
-<a class="home-guide" href="/guides/server/vps">
+<a class="home-guide" href="/application/reference/errors">
 <span class="home-guide-text">
-<span class="home-guide-title">VPS</span>
-<span class="home-guide-details">Bash scripts to provision and install Chevereto on any virtual private server.</span>
+<span class="home-guide-title">Errors</span>
+<span class="home-guide-details">Tell Chevereto errors from server issues and trace them by incident id.</span>
 </span>
 <svg class="home-guide-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
 </a>
-<a class="home-guide" href="/guides/cpanel/">
+<a class="home-guide" href="/application/reference/security">
 <span class="home-guide-text">
-<span class="home-guide-title">cPanel</span>
-<span class="home-guide-details">Install on managed hosting using the cPanel interface, no tech knowledge required.</span>
-</span>
-<svg class="home-guide-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-</a>
-<a class="home-guide" href="/guides/plesk/">
-<span class="home-guide-text">
-<span class="home-guide-title">Plesk</span>
-<span class="home-guide-details">Install on managed hosting using the Plesk interface, no tech knowledge required.</span>
+<span class="home-guide-title">Security</span>
+<span class="home-guide-details">Checklist to keep your installation and server hardened.</span>
 </span>
 <svg class="home-guide-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
 </a>
