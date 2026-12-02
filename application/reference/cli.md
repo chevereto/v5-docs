@@ -36,7 +36,7 @@ docker exec -it --user www-data \
 
 ### Bulk importer
 
-The `bulk-importer` command process files for [Bulk importer](https://v4-admin.chevereto.com/dashboard/bulk-importer.html).
+The `bulk-importer` command process files for [Bulk importer](https://v5-admin.chevereto.com/dashboard/bulk-importer.html).
 
 ```sh
 app/bin/cli -C bulk-importer

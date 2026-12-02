@@ -57,8 +57,8 @@ export default defineConfig({
       {
         text: 'Manuals',
         items: [
-          { text: 'Admin manual', link: 'https://v4-admin.chevereto.com/' },
-          { text: 'User manual', link: 'https://v4-user.chevereto.com/' },
+          { text: 'Admin manual', link: 'https://v5-admin.chevereto.com/' },
+          { text: 'User manual', link: 'https://v5-user.chevereto.com/' },
         ],
       },
       {

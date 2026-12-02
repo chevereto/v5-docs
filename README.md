@@ -34,8 +34,8 @@ For Chevereto V3 users:
 
 ## Manuals
 
-* [User Manual](https://v4-user.chevereto.com)
-* [Admin Manual](https://v4-admin.chevereto.com)
+* [User Manual](https://v5-user.chevereto.com)
+* [Admin Manual](https://v5-admin.chevereto.com)
 
 ## Troubleshooting
 

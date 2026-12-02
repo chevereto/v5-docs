@@ -6,7 +6,7 @@ Debug refers to check the system logs, error messages, and any other information
 
 ## Debug with user interface
 
-To debug errors go to [Settings > System > Debug errors](https://v4-admin.chevereto.com/settings/system.html#debug-errors) and enable "Debug errors". By enabling this Chevereto will debug errors to the screen (only to administrators).
+To debug errors go to [Settings > System > Debug errors](https://v5-admin.chevereto.com/settings/system.html#debug-errors) and enable "Debug errors". By enabling this Chevereto will debug errors to the screen (only to administrators).
 
 ## Debug with xrDebug
 

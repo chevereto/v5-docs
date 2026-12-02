@@ -15,10 +15,10 @@ The following settings are encrypted in the database:
 | Setting                                                                                                                  | Key                                |
 | ------------------------------------------------------------------------------------------------------------------------ | ---------------------------------- |
 | [API V1 key (public)](../../api/1/authorization.md)                                                                      | api_v1_key                         |
-| [Email SMTP server](https://v4-admin.chevereto.com/settings/email.html#smtp-server-and-port)                             | email_smtp_server                  |
+| [Email SMTP server](https://v5-admin.chevereto.com/settings/email.html#smtp-server-and-port)                             | email_smtp_server                  |
 | Email SMTP port                                                                                                          | email_smtp_server_port             |
-| [Email SMTP username](https://v4-admin.chevereto.com/settings/email.html#smtp-username)                                  | email_smtp_server_username         |
-| [Email SMTP password](https://v4-admin.chevereto.com/settings/email.html#smtp-password)                                  | email_smtp_server_password         |
+| [Email SMTP username](https://v5-admin.chevereto.com/settings/email.html#smtp-username)                                  | email_smtp_server_username         |
+| [Email SMTP password](https://v5-admin.chevereto.com/settings/email.html#smtp-password)                                  | email_smtp_server_password         |
 | AhaSend API key                                                                                                          | email_ahasend_api_key              |
 | Amazon SES access key                                                                                                    | email_ses_access_key               |
 | Amazon SES secret key                                                                                                    | email_ses_secret_key               |
@@ -47,12 +47,12 @@ The following settings are encrypted in the database:
 | Scaleway API key                                                                                                         | email_scaleway_api_key             |
 | SendGrid API key                                                                                                         | email_sendgrid_api_key             |
 | Sweego API key                                                                                                           | email_sweego_api_key               |
-| [reCAPTCHA secret key](https://v4-admin.chevereto.com/settings/external-services.html#recaptcha-secret-key)              | captcha_secret                     |
-| [Disqus secret key](https://v4-admin.chevereto.com/settings/external-services.html#disqus-secret-key)                    | disqus_secret_key                  |
-| [Akismet API key](https://v4-admin.chevereto.com/settings/external-services.html#akismet-api-key)                        | akismet_api_key                    |
-| [ModerateContent API Key](https://v4-admin.chevereto.com/settings/external-services.html#moderatecontent-api-key)        | moderatecontent_key                |
-| [Project Arachnid API Username](https://v4-admin.chevereto.com/settings/external-services.html#project-arachnid-api-key) | arachnid_api_username              |
-| [Project Arachnid API Password](https://v4-admin.chevereto.com/settings/external-services.html#project-arachnid-api-key) | arachnid_api_password              |
+| [reCAPTCHA secret key](https://v5-admin.chevereto.com/settings/external-services.html#recaptcha-secret-key)              | captcha_secret                     |
+| [Disqus secret key](https://v5-admin.chevereto.com/settings/external-services.html#disqus-secret-key)                    | disqus_secret_key                  |
+| [Akismet API key](https://v5-admin.chevereto.com/settings/external-services.html#akismet-api-key)                        | akismet_api_key                    |
+| [ModerateContent API Key](https://v5-admin.chevereto.com/settings/external-services.html#moderatecontent-api-key)        | moderatecontent_key                |
+| [Project Arachnid API Username](https://v5-admin.chevereto.com/settings/external-services.html#project-arachnid-api-key) | arachnid_api_username              |
+| [Project Arachnid API Password](https://v5-admin.chevereto.com/settings/external-services.html#project-arachnid-api-key) | arachnid_api_password              |
 | Asset storage key                                                                                                        | asset_storage_key                  |
 | Asset storage secret                                                                                                     | asset_storage_secret               |
 | Asset storage bucket                                                                                                     | asset_storage_bucket               |
@@ -115,7 +115,7 @@ Chevereto installations previous the introduction of encryption will require to 
 
 To manually enable encryption:
 
-* Enable [maintenance](https://v4-admin.chevereto.com/settings/system.html#maintenance) mode.
+* Enable [maintenance](https://v5-admin.chevereto.com/settings/system.html#maintenance) mode.
 * [Configure](../configuration/configuring.md) the `CHEVERETO_ENCRYPTION_KEY` variable.
 * Run [encrypt-secrets](cli.md#encrypt-secrets) command.
 * Disable maintenance mode.
@@ -126,7 +126,7 @@ When disabling encryption all the cipher texts stored in the database will be re
 
 To disable encryption:
 
-* Enable [maintenance](https://v4-admin.chevereto.com/settings/system.html#maintenance) mode.
+* Enable [maintenance](https://v5-admin.chevereto.com/settings/system.html#maintenance) mode.
 * Run [decrypt-secrets](cli.md#decrypt-secrets) command.
 * [Configure](../configuration/configuring.md) the `CHEVERETO_ENCRYPTION_KEY` variable to empty string.
 * Disable maintenance mode.

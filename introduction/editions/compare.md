@@ -184,7 +184,7 @@ Upload and share the following media types from device file browser, drag and dr
 * Embed codes (content)
 * Custom JS & CSS
 * Universal CDN support
-* [Default language](https://v4-admin.chevereto.com/settings/languages.html#default-language)
+* [Default language](https://v5-admin.chevereto.com/settings/languages.html#default-language)
 * API settings (availability)
 * User profile view
 
@@ -206,7 +206,7 @@ Upload and share the following media types from device file browser, drag and dr
 | Logo height                                                                                   |   –   |   ✅   |   ✅   |
 | OAuth2 login providers (X, Facebook, Google, Discord, etc)                                    |   –   |   ✅   |   ✅   |
 | Hide "Powered by Chevereto" footer                                                            |   –   |   –   |   ✅   |
-| [Enabled languages](https://v4-admin.chevereto.com/settings/languages.html#enabled-languages) |   –   |   –   |   ✅   |
+| [Enabled languages](https://v5-admin.chevereto.com/settings/languages.html#enabled-languages) |   –   |   –   |   ✅   |
 | Routing (user, image, video, album)                                                           |   –   |   –   |   ✅   |
 | Routing root                                                                                  |   –   |   –   |   ✅   |
 | External services                                                                             |   –   |   –   |   ✅   |
@@ -256,8 +256,8 @@ Upload and share the following media types from device file browser, drag and dr
 | User email confirmation                                                                     |   –   |   ✅   |   ✅   |
 | User email for social login                                                                 |   –   |   ✅   |   ✅   |
 | Watermarks                                                                                  |   –   |   ✅   |   ✅   |
-| [Auto language](https://v4-admin.chevereto.com/settings/languages.html#auto-language)       |   –   |   –   |   ✅   |
-| [Language chooser](https://v4-admin.chevereto.com/settings/languages.html#language-chooser) |   –   |   –   |   ✅   |
+| [Auto language](https://v5-admin.chevereto.com/settings/languages.html#auto-language)       |   –   |   –   |   ✅   |
+| [Language chooser](https://v5-admin.chevereto.com/settings/languages.html#language-chooser) |   –   |   –   |   ✅   |
 | SEO URLs (media and album)                                                                  |   –   |   –   |   ✅   |
 | Cookie law compliance                                                                       |   –   |   –   |   ✅   |
 | Flood protection                                                                            |   –   |   –   |   ✅   |
