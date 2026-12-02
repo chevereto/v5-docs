@@ -54,6 +54,24 @@ Environment variables for [debug](../../developer/how-to/debug.md).
 | --------------------- | ------- |
 | CHEVERETO_DEBUG_LEVEL | 1       |
 
+## Runtime environment
+
+Environment variable for the runtime environment. Available `prod`, `dev`.
+
+| Variable              | Default |
+| --------------------- | ------- |
+| CHEVERETO_ENVIRONMENT | prod    |
+
+When `CHEVERETO_ENVIRONMENT` is `dev`:
+
+* Errors are displayed in full, regardless of the `debug_errors` setting.
+* [xrDebug](#xrdebug-variables) is enabled. If `CHEVERETO_SERVICING` is `docker` and `CHEVERETO_XRDEBUG_HOST` is `localhost`, the host is set to `host.docker.internal`.
+* The `null` email API becomes available, which discards all outgoing email.
+
+::: danger
+Don't use `dev` in production.
+:::
+
 ## Edition variable
 
 Environment variable for the Chevereto edition.
@@ -76,15 +94,21 @@ Environment variable for the Chevereto edition.
 
 Environment variables for the hostname configuration.
 
-| Variable                | Default   |
-| ----------------------- | --------- |
-| CHEVERETO_HOSTNAME      | localhost |
-| CHEVERETO_HOSTNAME_PATH | /         |
-| CHEVERETO_HTTPS         | 1         |
+| Variable                    | Default   |
+| --------------------------- | --------- |
+| CHEVERETO_HOSTNAME          | localhost |
+| CHEVERETO_HOSTNAME_PATH     | /         |
+| CHEVERETO_HTTPS             | 1         |
+| CHEVERETO_INTERNAL_HOSTNAME | localhost |
 
 For `CHEVERETO_HOSTNAME` it refers to the network identifier and it supports hostname, ip address and domain name. It also supports suffixing the port (e.g., example.com:8080).
 
 "Network identifier" conveys the idea of any entity that can identify or locate a resource or device within a network.
+
+`CHEVERETO_INTERNAL_HOSTNAME` is the hostname used to reach the application from inside the network (e.g., the container service name). Requests to this hostname are treated like requests to `localhost`:
+
+* With `CHEVERETO_SERVICING=docker`, requests to this hostname (or to `host.docker.internal`) resolve to `CHEVERETO_HOSTNAME`.
+* It can reach the [Tenants API](../../api/4/tenants.md) and its internal config endpoint.
 
 ## Encryption key
 
@@ -107,10 +131,13 @@ Environment variables for the session driver.
 
 Environment variables for controlling image handling.
 
-| Variable                          | Default                                  |
-| --------------------------------- | ---------------------------------------- |
-| CHEVERETO_IMAGE_FORMATS_AVAILABLE | ["AVIF","JPEG","PNG","BMP","GIF","WEBP"] |
-| CHEVERETO_IMAGE_LIBRARY           | imagick                                  |
+| Variable                          | Default                                        |
+| --------------------------------- | ---------------------------------------------- |
+| CHEVERETO_IMAGE_FORMATS_AVAILABLE | ["AVIF","JXL","JPEG","PNG","BMP","GIF","WEBP"] |
+| CHEVERETO_IMAGE_LIBRARY           | imagick                                        |
+| CHEVERETO_IMAGICK_MEMORY_LIMIT    | 1G                                             |
+
+* `CHEVERETO_IMAGICK_MEMORY_LIMIT` sets the ImageMagick memory resource limit, using php.ini shorthand (e.g., `512M`, `1G`). The memory-map limit is set to twice this value. It applies only when `CHEVERETO_IMAGE_LIBRARY` is `imagick`. Use `0` to keep the ImageMagick defaults.
 
 ## Binary paths
 
@@ -190,6 +217,7 @@ Environment variables for the context where Chevereto system is being provided. 
 | CHEVERETO_ENABLE_FAVICON                    | 1       |
 | CHEVERETO_ENABLE_FOLLOWERS                  | 1       |
 | CHEVERETO_ENABLE_FORCE_POWERED_BY_FOOTER    | 0       |
+| CHEVERETO_ENABLE_HOMEPAGE_CUSTOM            | 1       |
 | CHEVERETO_ENABLE_HTACCESS_CHECK             | 0       |
 | CHEVERETO_ENABLE_IP_BANS                    | 1       |
 | CHEVERETO_ENABLE_LANGUAGE_CHOOSER           | 1       |
@@ -200,6 +228,7 @@ Environment variables for the context where Chevereto system is being provided. 
 | CHEVERETO_ENABLE_MODERATION                 | 1       |
 | CHEVERETO_ENABLE_NEWS_CHECK                 | 1       |
 | CHEVERETO_ENABLE_NOTIFICATIONS              | 1       |
+| CHEVERETO_ENABLE_NSFW_CONTROLS              | 1       |
 | CHEVERETO_ENABLE_PAGES                      | 1       |
 | CHEVERETO_ENABLE_PHP_PAGES                  | 0       |
 | CHEVERETO_ENABLE_POWERED_BY_SETTING         | 1       |
@@ -221,7 +250,14 @@ Environment variables for the context where Chevereto system is being provided. 
 | CHEVERETO_ENABLE_UPLOAD_URL                 | 1       |
 | CHEVERETO_ENABLE_UPLOAD_WATERMARK           | 1       |
 | CHEVERETO_ENABLE_USERS                      | 1       |
+| CHEVERETO_ENABLE_USERS_CUSTOM               | 1       |
 | CHEVERETO_ENABLE_XRDEBUG                    | 0       |
+
+When one of these toggles is `0`, its dashboard settings are locked to fixed values:
+
+* `CHEVERETO_ENABLE_HOMEPAGE_CUSTOM` locks the homepage cover image, title, paragraph and call to action to the defaults.
+* `CHEVERETO_ENABLE_NSFW_CONTROLS` turns off `image_lock_nsfw_editing`, the setting that stops users from editing the NSFW flag of their content.
+* `CHEVERETO_ENABLE_USERS_CUSTOM` locks these user settings: minimum age `0`, avatar max size `1` MB, background max size `2` MB, signup notifications off, and email confirmation required (including for social login signups).
 
 ## Limits
 
