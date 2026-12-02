@@ -39,21 +39,25 @@ Having issues? Check the following common pitfalls:
 
 The following `ini` values are recommended for Chevereto installations.
 
-**Note:** Check which `ini` files are loaded at your Chevereto `/dashboard`.
+::: tip Loaded configuration
+Check which `ini` files are loaded at your Chevereto `/dashboard`.
+:::
 
 ```sh
 upload_max_filesize = 64M;
 post_max_size = 64M;
 max_execution_time = 30;
 memory_limit = 512M;
+ffi.enable = true;
 ```
 
-| Property            | Description                                      | Example             |
-| ------------------- | ------------------------------------------------ | ------------------- |
-| upload_max_filesize | Maximum upload size                              | `64M` for 64 MB     |
-| post_max_size       | Maximum post size                                | Same as above       |
-| max_execution_time  | Maximum time to execute the software, in seconds | `30` for 30 seconds |
-| memory_limit        | Maximum memory to allocate                       | `512M` for 512 MB   |
+| Property            | Description                                      | Example |
+| ------------------- | ------------------------------------------------ | ------- |
+| upload_max_filesize | Maximum upload size                              | `64M`   |
+| post_max_size       | Maximum post size                                | `64M`   |
+| max_execution_time  | Maximum time to execute the software, in seconds | `30`    |
+| memory_limit        | Maximum memory to allocate                       | `512M`  |
+| ffi.enable          | Enable FFI support (required for libvips)        | `true`  |
 
 You can toggle this limits to reflect your hardware and server load. Check this article for more info: [PHP common pitfalls](http://www.php.net/manual/en/features.file-upload.common-pitfalls.php).
 
@@ -61,17 +65,25 @@ You can toggle this limits to reflect your hardware and server load. Check this 
 
 The following PHP extensions are required for Chevereto.
 
+* bcmath
 * curl
 * exif
 * fileinfo
-* gd
 * hash
-* imagick
+* intl
 * json
 * pdo
 * pdo-mysql (nd_pdo_mysql)
 * session
 * xml
+
+The following extensions are optional for Chevereto.
+
+* ffi
+* ftp
+* gd
+* imagick
+* opcache
 
 Chevereto uses [PDO](https://www.php.net/manual/en/book.pdo.php) for database access and it requires the [MySQL Native Driver](https://www.php.net/manual/en/book.mysqlnd.php) (`mysqlnd`).
 
@@ -83,30 +95,18 @@ Chevereto requires unrestricted access to **all PHP functions**. Note that the f
 
 ## Image library
 
-The image library (GD, Imagick) should be provided with support for `PNG GIF JPG BMP WEBP`. By default, Chevereto prefers Imagick and fallback to GD.
+The image library (libvips, Imagick, GD) should be provided with support for `AVIF JXL JPEG PNG BMP GIF WEBP`. By default, Chevereto prefers Imagick for compatibility, then libvips and fallback to GD.
 
-If you need to explicit use GD you can pass this [ENV](../configuration/environment.md#image-handling-variables):
+If you need to explicit use libvips you can pass this [ENV](../configuration/environment.md#image-handling-variables):
 
 ```php
-CHEVERETO_IMAGE_LIBRARY=gd
+CHEVERETO_IMAGE_LIBRARY=vips
 ```
 
-If the server doesn't provide support for all the image formats handled by Chevereto, the ENV must reflect only the system supported formats. In the following example Chevereto is configured with explicit support only for PNG, GIF, BMP and JPG (removes WEBP):
+If the server doesn't provide support for all the image formats handled by Chevereto, the ENV must reflect only the system supported formats. In the following example Chevereto is configured with explicit support only for PNG, GIF, BMP and JPG:
 
 ```php
 CHEVERETO_IMAGE_FORMATS_AVAILABLE='["JPG","PNG","BMP","GIF"]'
-```
-
-### Configuring ImageMagick
-
-Additional recommended ImageMagick configuration at `/etc/ImageMagick-6/policy.xml` file:
-
-```xml
-<policymap>
-    <!-- policies -->
-    <policy domain="resource" name="width" value="16KP"/>
-    <policy domain="resource" name="height" value="16KP"/>
-</policymap>
 ```
 
 ## Filesystem
@@ -119,7 +119,7 @@ User running `php` must be in the **owner group** of the installation directory 
 * ./images
 * ./importing
 
-User generated content is stored at:
+User generated content is stored by default at:
 
 * ./images
 * ./content/images/users
