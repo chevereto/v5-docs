@@ -9,6 +9,7 @@ For a closer look at all the features in action, request a demo of the Chevereto
 Upload and share the following media types from device file browser, drag and drop, on-the-fly device camera, clipboard, URL, ShareX and via API.
 
 * image/avif
+* image/jxl
 * image/jpeg
 * image/gif
 * image/png
@@ -21,7 +22,7 @@ Upload and share the following media types from device file browser, drag and dr
 ## Uploading features
 
 * Image & Video uploads
-* AVIF JPEG PNG BMP GIF WEBP MOV MP4 WEBM
+* AVIF JXL JPEG PNG BMP GIF WEBP MOV MP4 WEBM
 * Chunked uploads
 * Lossless media handling (JPEG auto-orientation & EXIF removal)
 * User uploads, guest uploads
@@ -41,12 +42,12 @@ Upload and share the following media types from device file browser, drag and dr
 * Upload plugin (PUP.js, postMessage)
 * Bulk importer (batch upload)
 
-| Uploading features           |   Free    |   Lite    |  Pro  |
-| ---------------------------- | :-------: | :-------: | :---: |
-| Upload moderation            |     –     |     –     |   ✅   |
-| Watermark image uploads      |     –     |     ✅     |   ✅   |
-| Site storage API             | Local, S3 | Local, S3 |  All  |
-| Upload storage API           | Local, S3 | Local, S3 |  All  |
+| Uploading features      |   Free    |   Lite    |  Pro  |
+| ----------------------- | :-------: | :-------: | :---: |
+| Upload moderation       |     –     |     –     |   ✅   |
+| Watermark image uploads |     –     |     ✅     |   ✅   |
+| Site storage API        | Local, S3 | Local, S3 |  All  |
+| Upload storage API      | Local, S3 | Local, S3 |  All  |
 
 ## Storage APIs
 
@@ -184,9 +185,6 @@ Upload and share the following media types from device file browser, drag and dr
 * Custom JS & CSS
 * Universal CDN support
 * [Default language](https://v4-admin.chevereto.com/settings/languages.html#default-language)
-* Logo & branding
-* Logo type (vector, image, text)
-* Logo height
 * API settings (availability)
 * User profile view
 
@@ -202,8 +200,11 @@ Upload and share the following media types from device file browser, drag and dr
 | User min age required                                                                         |   –   |   ✅   |   ✅   |
 | User avatar max file size                                                                     |   –   |   ✅   |   ✅   |
 | User background max file size                                                                 |   –   |   ✅   |   ✅   |
+| Logo & branding                                                                               |   –   |   ✅   |   ✅   |
 | Logo favicon image                                                                            |   –   |   ✅   |   ✅   |
-| OAuth2 login providers (Amazon, Google, Discord, etc)                                         |   –   |   ✅   |   ✅   |
+| Logo type (vector, image, text)                                                               |   –   |   ✅   |   ✅   |
+| Logo height                                                                                   |   –   |   ✅   |   ✅   |
+| OAuth2 login providers (X, Facebook, Google, Discord, etc)                                    |   –   |   ✅   |   ✅   |
 | Hide "Powered by Chevereto" footer                                                            |   –   |   –   |   ✅   |
 | [Enabled languages](https://v4-admin.chevereto.com/settings/languages.html#enabled-languages) |   –   |   –   |   ✅   |
 | Routing (user, image, video, album)                                                           |   –   |   –   |   ✅   |
