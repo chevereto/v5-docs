@@ -14,7 +14,7 @@ This Chevereto edition is Open Source software available at [chevereto/chevereto
 
 ## Limitations
 
-Chevereto Free edition is focused on personal/community use. It excludes moderations and other enhancements available in [Chevereto Lite](./chevereto-lite.md) and [Chevereto Pro](./chevereto-pro.md).
+Chevereto Free edition is focused on personal/community use. It excludes moderation and other enhancements available in [Chevereto Lite](./chevereto-lite.md) and [Chevereto Pro](./chevereto-pro.md).
 
 ## Use cases
 
