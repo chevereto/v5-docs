@@ -66,6 +66,12 @@
   }
 }
 
+/* Tighter tracking for the hero title (VitePress default is -0.4px) */
+.VPHero .name,
+.VPHero .text {
+  letter-spacing: -0.025em;
+}
+
 /* Hand-drawn underline for "your rules" in the hero text */
 .VPHero .hand-underline {
   position: relative;
