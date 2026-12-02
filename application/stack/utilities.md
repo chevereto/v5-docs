@@ -22,10 +22,10 @@ Chevereto requires FFmpeg and FFprobe to process video uploads. These tools are 
 
 Chevereto requires ExifTool to lossless strip image metadata.
 
-## ExifTran
+## exiftran
 
 `exiftran`
 
-- [fbida project](https://www.kraxel.org/blog/linux/fbida/)
+- [exiftran repository](https://github.com/kraxel/fbida/blob/master/exiftran.c)
 
-Chevereto requires ExifTran to lossless auto-orientate images.
+Chevereto requires exiftran to lossless auto-orientate images.
