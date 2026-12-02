@@ -10,6 +10,7 @@ This Chevereto edition is no longer available for purchase.
 
 * **Image and video hosting** - Upload, organize, and manage media effortlessly.
 * **Multi-user support** - Allow users to create accounts and share content.
+* **Multi-provider login** - Let users sign in with [login providers](https://v5-admin.chevereto.com/features/login-providers.html) like Google, GitHub, Discord, X, and more.
 * **Community sharing** - Perfect for teams, classes, sports groups, and more.
 * **Affordable** - Budget-friendly without sacrificing reliability.
 
