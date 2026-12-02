@@ -6,10 +6,9 @@ import './custom.css'
 
 export default {
   extends: DefaultTheme,
-  // Same as the old .vuepress/theme/layouts/Layout.vue: Chevereto Cloud banner on top of the sidebar.
   Layout: () =>
     h(DefaultTheme.Layout, null, {
-      'sidebar-nav-before': () =>
+      'aside-ads-before': () =>
         h(
           'a',
           {
@@ -18,7 +17,10 @@ export default {
             target: '_blank',
             rel: 'noopener noreferrer',
           },
-          [h('img', { src: withBase('/products/cloud/social-preview.png'), alt: 'Chevereto Cloud' })],
+          [
+            h('img', { src: withBase('/products/cloud/social-preview.png'), alt: 'Chevereto Cloud' }),
+            h('span', { class: 'cloud-promo__text' }, 'Deploy your Chevereto application in seconds'),
+          ],
         ),
     }),
 } satisfies Theme
