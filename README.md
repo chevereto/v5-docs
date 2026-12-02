@@ -113,11 +113,6 @@ Don't want to manage servers? [Chevereto Cloud](https://cloud.chevereto.com) han
 
 <div class="home-card">
 
-### <svg class="home-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> Manuals
-
-* [User Manual](https://v5-user.chevereto.com)
-* [Admin Manual](https://v5-admin.chevereto.com)
-
 ### <svg class="home-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2v2"/><path d="M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></svg> Troubleshooting
 
 Got a `Something went wrong` message? Don't panic and check our [Troubleshooting](application/reference/errors.md#something-went-wrong) guide.
@@ -125,6 +120,12 @@ Got a `Something went wrong` message? Don't panic and check our [Troubleshooting
 ### <svg class="home-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg> Support
 
 Go to [chevereto.com/support](https://chevereto.com/support).
+
+### <svg class="home-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> Links
+
+* [Website](https://chevereto.com)
+* [Releases](https://releases.chevereto.com)
+* [All resources](introduction/get-started/links.md)
 
 </div>
 
