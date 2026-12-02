@@ -2,9 +2,7 @@
 
 | Version | Redis |
 | ------- | ----- |
-| 4.5     | 8     |
-| 4.4     | 8     |
-| 4.3     | 8     |
+| 5.0     | 8     |
 
 Chevereto supports Redis for application-level caching and session storage. While optional, using Redis is recommended to improve performance and reduce database load.
 
@@ -26,6 +24,7 @@ Chevereto uses Redis cache for:
 * Top Tags
 * Variables
 * Sessions
+* Login
 
 ## Application cache
 
