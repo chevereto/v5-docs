@@ -4,14 +4,12 @@ Chevereto relies on the visitor IP address for flood protection, IP bans, login 
 
 ## Environment variables
 
-| Variable                                     | Default                 | Description                                                                                        |
-| -------------------------------------------- | ----------------------- | -------------------------------------------------------------------------------------------------- |
-| `CHEVERETO_HEADER_CLIENT_IP`                 | (empty)                 | Header that carries the visitor IP. When empty, `REMOTE_ADDR` is used and all headers are ignored. |
-| `CHEVERETO_HEADER_CLIENT_IP_TRUSTED_PROXIES` | (empty)                 | Comma-separated IPs, CIDR ranges and keywords for the proxies allowed to set that header.          |
-| `CHEVERETO_HEADER_FORWARDED_HOST`            | `HTTP_X_FORWARDED_HOST` | Header that carries the original host. Only used when the router secret matches.                   |
-| `CHEVERETO_HEADER_ROUTER_SECRET`             | `HTTP_X_ROUTER_SECRET`  | Header that carries the router secret.                                                             |
-| `CHEVERETO_ROUTER_SECRET`                    | (empty)                 | Shared secret that enables the forwarded host header. Empty disables it.                           |
-| `CHEVERETO_HTTPS`                            | Detected                | Set to `1` to force HTTPS URLs, `0` to force HTTP.                                                 |
+- `CHEVERETO_HEADER_CLIENT_IP`: Header that carries the visitor IP. When empty, `REMOTE_ADDR` is used and all headers are ignored. Default: empty.
+- `CHEVERETO_HEADER_CLIENT_IP_TRUSTED_PROXIES`: Comma-separated IPs, CIDR ranges and keywords for the proxies allowed to set that header. Default: empty.
+- `CHEVERETO_HEADER_FORWARDED_HOST`: Header that carries the original host. Only used when the router secret matches. Default: `HTTP_X_FORWARDED_HOST`.
+- `CHEVERETO_HEADER_ROUTER_SECRET`: Header that carries the router secret. Default: `HTTP_X_ROUTER_SECRET`.
+- `CHEVERETO_ROUTER_SECRET`: Shared secret that enables the forwarded host header. Empty disables it. Default: empty.
+- `CHEVERETO_HTTPS`: Set to `1` to force HTTPS URLs, `0` to force HTTP. Default: detected.
 
 ### Header name
 
