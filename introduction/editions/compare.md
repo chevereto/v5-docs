@@ -68,6 +68,7 @@ Upload and share the following media types from device file browser, drag and dr
 ## Content
 
 * Listing viewer
+* Slideshow (fullscreen image & video playback with timeline, mute and keyboard controls)
 * Dedicated Media, Album, Tags & Users listings
 * Configure items per page
 * Listing type (paginated/endless)
@@ -130,13 +131,13 @@ Upload and share the following media types from device file browser, drag and dr
 
 * Call-to-action album buttons
 * Random button
-* Notifications
 * List users
 
 | Social features | Free  | Lite  |  Pro  |
 | --------------- | :---: | :---: | :---: |
 | Followers       |   –   |   ✅   |   ✅   |
 | Likes           |   –   |   ✅   |   ✅   |
+| Notifications   |   –   |   ✅   |   ✅   |
 
 ## Security
 
@@ -192,7 +193,7 @@ Upload and share the following media types from device file browser, drag and dr
 | --------------------------------------------------------------------------------------------- | :---: | :---: | :---: |
 | Guest API key                                                                                 |   ✅   |   ✅   |   ✅   |
 | Homepage style                                                                                |   ✅   |   ✅   |   ✅   |
-| Homepage cover images                                                                         |   –   |   ✅   |   ✅   |
+| Homepage cover images (slideshow)                                                             |   –   |   ✅   |   ✅   |
 | Homepage title & paragraph                                                                    |   –   |   ✅   |   ✅   |
 | Homepage call to action                                                                       |   –   |   ✅   |   ✅   |
 | Pages                                                                                         |   –   |   ✅   |   ✅   |
@@ -227,10 +228,8 @@ Upload and share the following media types from device file browser, drag and dr
 * NSFW listings
 * Blur NSFW content
 * NSFW on random mode
-* Banners on NSFW
 * Upload toggle (users, guest; guest disabled by default)
 * Upload (URL)
-* Upload moderation
 * Upload embed codes
 * Upload redirection
 * Upload duplication
@@ -259,13 +258,15 @@ Upload and share the following media types from device file browser, drag and dr
 | [Auto language](https://v5-admin.chevereto.com/settings/languages.html#auto-language)       |   –   |   –   |   ✅   |
 | [Language chooser](https://v5-admin.chevereto.com/settings/languages.html#language-chooser) |   –   |   –   |   ✅   |
 | SEO URLs (media and album)                                                                  |   –   |   –   |   ✅   |
+| Banners on NSFW                                                                             |   –   |   –   |   ✅   |
+| Upload moderation                                                                           |   –   |   –   |   ✅   |
 | Cookie law compliance                                                                       |   –   |   –   |   ✅   |
 | Flood protection                                                                            |   –   |   –   |   ✅   |
 
 ## System
 
 * Multitenancy support (Tenants API, Tenants CLI)
-* Image handling using GD or ImageMagick
+* Image handling using GD, ImageMagick or libvips
 * Theme palettes (10)
 * One-click upgrade (web, CLI; not available on Docker)
 * Maintenance mode
@@ -276,7 +277,7 @@ Upload and share the following media types from device file browser, drag and dr
 * Traefik integration (including Cloudflare middleware)
 * CLI console (update-check, stats-rebuild, cache tools, etc.)
 * Built-in debugger ([xrDebug](https://xrdebug.com))
-* REPL (PsySH, Tinkerwell)
+* REPL (PsySH)
 * Background file queue handling
 * Application-level caching
 * Configurable cache TTL
