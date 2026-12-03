@@ -44,6 +44,7 @@ export default defineConfig({
       ['meta', { property: 'og:image:height', content: String(OG_HEIGHT) }],
       ['meta', { property: 'og:image:alt', content: fullTitle }],
       ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+      ['meta', { name: 'twitter:site', content: '@chevereto' }],
       ['meta', { name: 'twitter:title', content: fullTitle }],
       ['meta', { name: 'twitter:description', content: description || SITE_DESCRIPTION }],
       ['meta', { name: 'twitter:image', content: image }],
@@ -82,7 +83,8 @@ export default defineConfig({
   lastUpdated: true,
 
   head: [
-    ['link', { rel: 'icon', href: '/logo.png' }],
+    ['link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicon-32x32.png' }],
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     ['link', { rel: 'apple-touch-icon', href: '/logo.png' }],
     ['link', { rel: 'manifest', href: '/manifest.json' }],
     ['meta', { name: 'theme-color', content: '#006edb' }],
