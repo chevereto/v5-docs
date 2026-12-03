@@ -110,15 +110,32 @@ export default defineConfig({
     nav: [
       ...nav,
       {
-        text: 'Manuals',
+        text: 'Resources',
         items: [
-          { text: 'Admin manual', link: 'https://v5-admin.chevereto.com/' },
-          { text: 'User manual', link: 'https://v5-user.chevereto.com/' },
+          {
+            text: 'Manuals',
+            items: [
+              { text: 'Admin manual', link: 'https://v5-admin.chevereto.com/' },
+              { text: 'User manual', link: 'https://v5-user.chevereto.com/' },
+            ],
+          },
+          {
+            text: 'Chevereto',
+            items: [
+              { text: 'Chevereto Cloud', link: 'https://cloud.chevereto.com' },
+              { text: 'Community', link: 'https://chevereto.com/community/' },
+              { text: 'Discord', link: 'https://chevereto.com/go/discord' },
+            ],
+          },
         ],
       },
       {
-        text: 'V5',
-        items: [{ text: 'V4 docs', link: 'https://v4-docs.chevereto.com/' }],
+        text: 'v5',
+        items: [
+          { text: 'Changelog', link: '/introduction/changelog/5.0', activeMatch: '^/introduction/changelog/' },
+          { text: 'Release notes', link: 'https://releases.chevereto.com/' },
+          { text: 'V4 docs', link: 'https://v4-docs.chevereto.com/' },
+        ],
       },
     ],
 

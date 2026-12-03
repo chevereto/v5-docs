@@ -15,11 +15,11 @@ import type { DefaultTheme } from 'vitepress'
  */
 export const structure: Record<string, Record<string, string>> = {
   '': {
-    'introduction/': 'Intro',
-    'application/': 'App',
-    'developer/': 'Dev',
+    'introduction/': 'Get started',
+    'guides/': 'Installation guides',
+    'application/': 'Application',
+    'developer/': 'Developer',
     'api/': 'API',
-    'guides/': 'Guides',
   },
 
   introduction: {
@@ -45,8 +45,8 @@ export const structure: Record<string, Record<string, string>> = {
   },
 
   application: {
-    'installing/': 'Installing & Updating',
     'features/': 'Features',
+    'installing/': 'Installing & Updating',
     'configuration/': 'Configuration',
     'stack/': 'Stack',
     'reference/': 'Reference',
@@ -113,7 +113,7 @@ export const structure: Record<string, Record<string, string>> = {
   },
 
   guides: {
-    'README.md': 'Installation guides',
+    'README.md': 'Overview',
     'docker/': 'Docker',
     'server/': 'Install on Server',
     'cpanel/': 'Install on cPanel',
@@ -145,7 +145,15 @@ export const structure: Record<string, Record<string, string>> = {
 }
 
 /** Top-level sections that get a nav entry. */
-export const navSections = ['introduction', 'application', 'developer', 'api', 'guides']
+export const navSections = ['introduction', 'application', 'developer', 'api']
+
+/**
+ * Sections shown as a group inside another section's sidebar (and nav entry),
+ * placed after the given entry. Their pages keep their own URLs.
+ */
+const embeds: Record<string, { into: string; after: string }> = {
+  guides: { into: 'application', after: 'installing/' },
+}
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const ignored = new Set(['node_modules', 'public', 'src'])
@@ -176,13 +184,13 @@ function entries(dir: string): string[] {
   return [...configured, ...rest]
 }
 
-function items(dir: string): DefaultTheme.SidebarItem[] {
+function items(dir: string, collapsed = false): DefaultTheme.SidebarItem[] {
   return entries(dir).map((entry) => {
     const rel = dir ? `${dir}/${entry}` : entry
     const label = structure[dir]?.[entry]
     if (entry.endsWith('/')) {
       const sub = rel.slice(0, -1)
-      return { text: label ?? entry.slice(0, -1), collapsed: false, items: items(sub) }
+      return { text: label ?? entry.slice(0, -1), collapsed, items: items(sub, collapsed) }
     }
     return { text: label ?? titleOf(path.join(root, rel)), link: toLink(rel) }
   })
@@ -198,8 +206,19 @@ function firstLink(list: DefaultTheme.SidebarItem[]): string | undefined {
 
 const sections = entries('').filter((e) => e.endsWith('/')).map((e) => e.slice(0, -1))
 
+/** A section's sidebar, with the sections embedded into it (their subgroups start collapsed). */
+function sectionItems(section: string): DefaultTheme.SidebarItem[] {
+  const list = items(section)
+  for (const [embedded, { into, after }] of Object.entries(embeds)) {
+    if (into !== section || !sections.includes(embedded)) continue
+    const group = { text: structure[''][`${embedded}/`] ?? embedded, collapsed: false, items: items(embedded, true) }
+    list.splice(entries(section).indexOf(after) + 1, 0, group)
+  }
+  return list
+}
+
 export const sidebar: DefaultTheme.SidebarMulti = Object.fromEntries(
-  sections.map((section) => [`/${section}/`, items(section)]),
+  sections.map((section) => [`/${section}/`, sectionItems(embeds[section]?.into ?? section)]),
 )
 
 export const nav: DefaultTheme.NavItem[] = navSections
@@ -207,5 +226,5 @@ export const nav: DefaultTheme.NavItem[] = navSections
   .map((s) => ({
     text: structure[''][`${s}/`] ?? s,
     link: firstLink(sidebar[`/${s}/`] as DefaultTheme.SidebarItem[]) ?? `/${s}/`,
-    activeMatch: `^/${s}/`,
+    activeMatch: `^/(${[s, ...Object.keys(embeds).filter((e) => embeds[e].into === s)].join('|')})/`,
   }))
