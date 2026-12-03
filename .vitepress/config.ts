@@ -122,7 +122,7 @@ export default defineConfig({
           {
             text: 'Chevereto',
             items: [
-              { text: 'Chevereto Cloud', link: 'https://cloud.chevereto.com' },
+              { text: 'Website', link: 'https://chevereto.com' },
               { text: 'Community', link: 'https://chevereto.com/community/' },
               { text: 'Discord', link: 'https://chevereto.com/go/discord' },
             ],
@@ -130,10 +130,8 @@ export default defineConfig({
         ],
       },
       {
-        text: 'v5',
+        text: 'V5',
         items: [
-          { text: 'Changelog', link: '/introduction/changelog/5.0', activeMatch: '^/introduction/changelog/' },
-          { text: 'Release notes', link: 'https://releases.chevereto.com/' },
           { text: 'V4 docs', link: 'https://v4-docs.chevereto.com/' },
         ],
       },
