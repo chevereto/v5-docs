@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://v5-docs.chevereto.com/sitemap.xml

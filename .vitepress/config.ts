@@ -1,3 +1,5 @@
+import { writeFile } from 'node:fs/promises'
+import { join } from 'node:path'
 import { defineConfig } from 'vitepress'
 import { nav, sidebar } from './sidebar'
 import { OG_HEIGHT, OG_WIDTH, ogImagePath, writeOgImages, type OgPage } from './og'
@@ -54,7 +56,13 @@ export default defineConfig({
     ]
   },
 
-  buildEnd: ({ outDir }) => writeOgImages(ogPages.values(), outDir),
+  buildEnd: async ({ outDir }) => {
+    await writeFile(
+      join(outDir, 'robots.txt'),
+      `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`,
+    )
+    await writeOgImages(ogPages.values(), outDir)
+  },
 
   // Content lives at the repo root; keep repo-only files out of the site.
   srcExclude: ['LICENSE', '**/node_modules/**'],
