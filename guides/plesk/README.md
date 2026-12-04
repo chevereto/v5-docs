@@ -1,7 +1,7 @@
 # Install Chevereto on Plesk
 
 ::: tip Installation service available
-We offer a [paid installation service](https://chevereto.com/support) for this guide. We will install Chevereto Plesk for you, including all the requirements and configurations.
+Get our [installation service](https://chevereto.com/support) and we'll handle the installation, requirements, and configuration on your server for you.
 :::
 
 Plesk is a web panel software available in managed servers, which are machines where the system libraries are installed and provisioned by your provider. In managed servers there's no need to install packages or compile libraries as Plesk provides an user interface for configuring the server.

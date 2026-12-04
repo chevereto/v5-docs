@@ -3,7 +3,7 @@
 Collection of bash scripts to install Chevereto in any VPS (Virtual Private Server).
 
 ::: tip Installation service available
-We offer a [paid installation service](https://chevereto.com/support) for this guide. We will install Chevereto VPS for you, including all the requirements and configurations.
+Get our [installation service](https://chevereto.com/support) and we'll handle the installation, requirements, and configuration on your server for you.
 :::
 
 ## Repository

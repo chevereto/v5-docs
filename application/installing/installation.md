@@ -6,7 +6,7 @@ If you want to run Chevereto on your own server, you need to install the self-ho
 Don't want to manage servers? [Chevereto Cloud](https://cloud.chevereto.com) handles the infrastructure for you, with no installation required.
 :::
 
-::: tip Installation service
+::: tip Installation service available
 Get our [installation service](https://chevereto.com/support) and we'll handle the installation, requirements, and configuration on your server for you.
 :::
 

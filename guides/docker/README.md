@@ -1,7 +1,7 @@
 # Install Chevereto on Docker
 
 ::: tip Installation service available
-We offer a [paid installation service](https://chevereto.com/support) for this guide. We will install Chevereto Docker for you, including all the requirements and configurations.
+Get our [installation service](https://chevereto.com/support) and we'll handle the installation, requirements, and configuration on your server for you.
 :::
 
 Roll your own multi-website Chevereto infrastructure with Chevereto Docker, a Docker-based system that allows you to deploy and maintain one or multiple Chevereto websites on demand.
