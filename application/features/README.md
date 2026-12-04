@@ -1,6 +1,6 @@
 # Features
 
-Chevereto is a self-hosted and cloud platform for hosting and sharing images and videos. It comes ready to use: user accounts, albums, storage, moderation and the admin Dashboard are all included.
+Chevereto comes ready to use: user accounts, albums, storage, moderation and the admin Dashboard are all included.
 
 The pages in this section explain the features that shape how you plan and run your website. To configure a feature, use the links to the admin manual at the end of each page.
 

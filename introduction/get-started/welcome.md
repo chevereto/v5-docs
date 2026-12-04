@@ -1,30 +1,53 @@
 # Welcome to Chevereto!
 
+[Chevereto](https://chevereto.com) is self-hosted software and cloud platform for running a multi-user image and video hosting service. It runs on your own server, so the media, the users and the domain stay under your control.
+
+This documentation covers everything you need to know about Chevereto V5, from what it is and how it works to installing and running it on your own server. Watch the video below for a quick overview.
+
 <div class="embed-responsive embed-responsive-16by9">
   <iframe class="embed-responsive-item m-0" src="https://www.youtube.com/embed/vbV_u1Aw1XA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
-## What is Chevereto?
+## Features at a glance
 
-[Chevereto](https://chevereto.com) is a self-hosted multi-user, full-featured media hosting solution. It can be used to create a myriad of applications or to empower existing systems, all around the concept of users hosting and interacting with media content.
+* **Large collections**: Handles very large image and video libraries and is optimized for network usage.
+* **Storage**: Local disk, Amazon S3, S3-compatible services, Cloudflare R2, Google Cloud Storage and more.
+* **Formats**: AVIF, JPEG XL, JPEG, PNG, WebP, GIF, BMP, MP4, MOV and WebM, with chunked uploads for large files.
+* **Uploading**: Drag and drop, clipboard, device camera, URL, API and ShareX.
+* **Users**: Accounts, roles and permissions, and sign-in with [login providers](../../application/features/login-providers.md) such as Google, GitHub and Discord.
+* **Moderation**: Review uploads before they are published.
+* **Branding**: Use your own logo and remove Chevereto branding.
+* **API**: A JSON API to connect Chevereto with other applications.
+
+Some of these features are only available in Chevereto Pro. See [Compare editions](../editions/compare.md) for the details.
 
 ## Use cases
 
-Chevereto on its core provides an image and video hosting service that you can configure to use it in different contexts. It is a turnkey system with many [features](https://chevereto.com/features), including:
+Chevereto can be configured for different contexts, including:
 
-* Image and video [host/sharing service](https://chevereto.com/service-providers)
+* Image and video [hosting service](https://chevereto.com/service-providers)
 * Media-based [sharing communities](https://chevereto.com/communities)
-* Media-driven portfolios for [content-creators](https://chevereto.com/content-creators)
-* Photography showcase for [photographers](https://chevereto.com/photographers)
-* Image and video media asset storage
+* Portfolios for [content creators](https://chevereto.com/content-creators)
+* Showcase for [photographers](https://chevereto.com/photographers)
+* Product [gallery for stores](https://chevereto.com/stores)
+* Private media library for a team or clients
 * SaaS media sharing platform
 
-Chevereto could be used to build your [store's gallery](https://chevereto.com/stores), a client portfolio, manage thousand of media assets and more. From a simple media gallery up to end-users interacting with each-other, Chevereto can leverage all the load of the media sharing layer for your project.
+It can be used as a single gallery or as a platform where many users upload, follow, like and share each other's media.
 
-The point of Chevereto is that it handles *very* large image collections and is optimized for network usage. Chevereto has been designed to provide media hosting and sharing at large scale. It is a robust and reliable solution that can be used to power your media driven project.
+## Editions
+
+* [Chevereto Pro](../editions/chevereto-pro.md): For professional and commercial use. Available at [chevereto.com/pricing](https://chevereto.com/pricing).
+* [Chevereto Free](../editions/chevereto-free.md): For personal use. Open source at [chevereto/chevereto](https://github.com/chevereto/chevereto).
 
 ## Origin
 
-Chevereto project began in **2007** as a self-hosted alternative to ImageShack. It started as one-click image hosting service and here we are. Chevereto is by far the most mature, advanced and feature-rich media hosting software available.
+The Chevereto project began in **2007** as a self-hosted alternative to ImageShack, starting as a one-click image hosting service. It has been in continuous development since then.
 
-You can learn the complete release history at [releases.chevereto.com](https://releases.chevereto.com)
+Browse the release history at [releases.chevereto.com](https://releases.chevereto.com).
+
+## Next steps
+
+* [Install Chevereto](../../application/installing/installation.md)
+* [Compare editions](../editions/compare.md)
+* [Links and resources](./links.md)

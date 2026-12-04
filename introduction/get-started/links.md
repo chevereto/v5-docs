@@ -1,38 +1,38 @@
 # Links
 
-Explore essential resources, updates, and related projects to get the most out of Chevereto.
+Official resources, community channels and related projects for Chevereto.
 
 ## Chevereto V5 resources
 
-Dive into detailed documentation and resources specifically tailored for Chevereto V5 users. From setup to advanced features, these links will guide you through every aspect of the platform.
+Documentation and release notes for Chevereto V5, from installation to administration.
 
-* [Chevereto V5 User manual](https://v5-user.chevereto.com/) - User guides for Chevereto V5.
-* [Chevereto V5 Admin manual](https://v5-admin.chevereto.com/) - Admin-specific documentation.
-* [Chevereto V5 Releases](https://releases.chevereto.com/5.X/) - Latest updates and changelogs.
+* [User manual](https://v5-user.chevereto.com/) - Guides for using Chevereto V5.
+* [Admin manual](https://v5-admin.chevereto.com/) - Guides for configuring and managing Chevereto V5.
+* [Releases](https://releases.chevereto.com/5.X/) - Changelogs for every Chevereto V5 release.
 
 ## General resources
 
-Access a variety of platforms to stay informed, learn, and connect with the Chevereto community. These links are your gateway to official updates, tutorials, and discussions.
+Official channels for news, tutorials and community support.
 
-* [Website](https://chevereto.com/) - The main hub for all things Chevereto.
-* [YouTube](https://www.youtube.com/@cheveretoofficial) - Tutorials and video guides.
-* [Newsletter](https://chevereto.com/go/newsletter) - Get updates via email.
+* [Website](https://chevereto.com/) - Official Chevereto website.
 * [Blog](https://blog.chevereto.com/) - News and announcements.
-* [Community](https://chevereto.com/community/) - Forums to connect with others.
+* [Newsletter](https://chevereto.com/go/newsletter) - Updates delivered by email.
+* [YouTube](https://www.youtube.com/@cheveretoofficial) - Video tutorials and guides.
+* [Community](https://chevereto.com/community/) - Forums for questions and discussion.
 * [Discord](https://chevereto.com/go/discord) - Live chat with the community.
-* [GitHub](https://github.com/chevereto) - Open source projects and contributions.
-* [Releases](https://releases.chevereto.com/) - All software release notes.
+* [GitHub](https://github.com/chevereto) - Source code and open source projects.
+* [Releases](https://releases.chevereto.com/) - Release notes for all Chevereto software.
 
-## Author's resources
+## Author
 
-Learn more about the person behind Chevereto. Discover the author's work, contributions, and personal projects that reflect the philosophy driving the platform.
+Chevereto is created and maintained by Rodolfo Berrios.
 
-* [Rodolfo Berrios](https://rodolfoberrios.com) - Creator of Chevereto.
-* [rodber (GitHub)](https://github.com/rodber) - Open source contributions.
+* [rodolfoberrios.com](https://rodolfoberrios.com) - Personal website.
+* [rodber on GitHub](https://github.com/rodber) - Open source work.
 
 ## Related projects
 
-Chevereto is supported by complementary tools and libraries that extend its functionality and showcase its innovative roots. Explore these related projects for additional resources.
+Other open source projects by the author of Chevereto.
 
-* [Chevere](https://chevere.org) - PHP development library.
-* [xrDebug](https://xrdebug.com) - Debugging tool.
+* [Chevere](https://chevere.org) - PHP library for building systems.
+* [xrDebug](https://xrdebug.com) - Lightweight web-based debugger.
