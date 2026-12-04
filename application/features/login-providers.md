@@ -2,7 +2,7 @@
 
 Chevereto lets users sign up and sign in with an account they already have on another service, such as Google, GitHub, Discord or X. They don't need to create a new password for your website.
 
-Login providers are available in Chevereto Lite and Chevereto Pro. See [Compare editions](../../introduction/editions/compare.md#admin).
+Login providers are available in Chevereto Pro. See [Compare editions](../../introduction/editions/compare.md#admin).
 
 ## Capabilities
 
@@ -15,5 +15,5 @@ Login providers are available in Chevereto Lite and Chevereto Pro. See [Compare 
 
 ## Admin manual
 
-* [Login providers](https://v5-admin.chevereto.com/features/login-providers.html) - Supported providers, their handles and how to create the provider app.
-* [Login providers settings](https://v5-admin.chevereto.com/settings/login-providers.html) - Enable providers and enter their credentials.
+* [Login providers](https://v5-admin.chevereto.com/integrations/login-providers) - Supported providers, their handles and how to create the provider app.
+* [Login providers settings](https://v5-admin.chevereto.com/settings/login-providers) - Enable providers and enter their credentials.

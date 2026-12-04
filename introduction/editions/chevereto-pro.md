@@ -10,7 +10,7 @@ This Chevereto edition is available for purchase at [chevereto.com/pricing](http
 
 * **Image and video hosting** - Upload, organize, and manage media effortlessly.
 * **Multi-user support** - Allow users to create accounts and share content.
-* **Multi-provider login** - Let users sign in with [login providers](https://v5-admin.chevereto.com/features/login-providers.html) like Google, GitHub, Discord, X, and more.
+* **Multi-provider login** - Let users sign in with [login providers](https://v5-admin.chevereto.com/integrations/login-providers) like Google, GitHub, Discord, X, and more.
 * **Advanced storage integrations** - Seamlessly connect with S3, Cloudflare R2, and more.
 * **Copyright branding** - Fully personalize the platform to match your business.
 * **Scalable** - Designed to grow with your needs.

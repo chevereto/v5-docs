@@ -33,7 +33,6 @@ export default {
     'introduction/editions': {
       'compare.md': 'Compare editions',
       'chevereto-pro.md': 'Chevereto Pro',
-      'chevereto-lite.md': 'Chevereto Lite',
       'chevereto-free.md': 'Chevereto Free',
     },
     'introduction/changelog': {

@@ -18,8 +18,6 @@ Multitenancy is meant for service providers and organizations that run many Chev
 * **One update for all** - Update Chevereto once and apply database migrations to every tenant with one command.
 * **Tenants CLI and API** - Create, edit, enable, disable and delete tenants from the command line or through the [Tenants API](../../api/4/tenants.md).
 
-See [Compare editions](../../introduction/editions/compare.md#system) for availability.
-
 ## Configuration
 
 * [Multitenancy](../configuration/multitenancy.md) - Enable multitenancy, manage plans and tenants, run jobs and apply updates.

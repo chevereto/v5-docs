@@ -17,4 +17,4 @@ To change strings or add a language, see [Language customization](../../develope
 
 ## Admin manual
 
-* [Languages settings](https://v5-admin.chevereto.com/settings/languages.html) - Default language, auto language, language chooser and enabled languages.
+* [Languages settings](https://v5-admin.chevereto.com/settings/languages) - Default language, auto language, language chooser and enabled languages.

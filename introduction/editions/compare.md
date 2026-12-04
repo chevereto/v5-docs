@@ -1,6 +1,6 @@
 # Compare editions
 
-This is a brief overview of the features available across Chevereto editions ([Chevereto Free](./chevereto-free.md), [Chevereto Lite](./chevereto-lite.md), and [Chevereto Pro](./chevereto-pro.md)).
+This is a brief overview of the features available across Chevereto editions ([Chevereto Free](./chevereto-free.md) and [Chevereto Pro](./chevereto-pro.md)).
 
 For a closer look at all the features in action, request a demo of the Chevereto Pro edition at [chevereto.com](https://chevereto.com).
 
@@ -42,28 +42,28 @@ Upload and share the following media types from device file browser, drag and dr
 * Upload plugin (PUP.js, postMessage)
 * Bulk importer (batch upload)
 
-| Uploading features      |   Free    |   Lite    |  Pro  |
-| ----------------------- | :-------: | :-------: | :---: |
-| Upload moderation       |     –     |     –     |   ✅   |
-| Watermark image uploads |     –     |     ✅     |   ✅   |
-| Site storage API        | Local, S3 | Local, S3 |  All  |
-| Upload storage API      | Local, S3 | Local, S3 |  All  |
+| Uploading features      |   Free    |  Pro  |
+| ----------------------- | :-------: | :---: |
+| Upload moderation       |     –     |   ✅   |
+| Watermark image uploads |     –     |   ✅   |
+| Site storage API        | Local, S3 |  All  |
+| Upload storage API      | Local, S3 |  All  |
 
 ## Storage APIs
 
-| Storage API           | Free  | Lite  |  Pro  |
-| --------------------- | :---: | :---: | :---: |
-| Local                 |   ✅   |   ✅   |   ✅   |
-| Amazon S3             |   ✅   |   ✅   |   ✅   |
-| S3 compatible         |   ✅   |   ✅   |   ✅   |
-| Cloudflare R2         |   ✅   |   ✅   |   ✅   |
-| Google Cloud Storage  |   –   |   –   |   ✅   |
-| Microsoft Azure       |   –   |   –   |   ✅   |
-| Alibaba Cloud OSS     |   –   |   –   |   ✅   |
-| SFTP                  |   –   |   –   |   ✅   |
-| FTP                   |   –   |   –   |   ✅   |
-| OpenStack Swift       |   –   |   –   |   ✅   |
-| Backblaze B2 (legacy) |   –   |   –   |   ✅   |
+| Storage API           | Free  |  Pro  |
+| --------------------- | :---: | :---: |
+| Local                 |   ✅   |   ✅   |
+| Amazon S3             |   ✅   |   ✅   |
+| S3 compatible         |   ✅   |   ✅   |
+| Cloudflare R2         |   ✅   |   ✅   |
+| Google Cloud Storage  |   –   |   ✅   |
+| Microsoft Azure       |   –   |   ✅   |
+| Alibaba Cloud OSS     |   –   |   ✅   |
+| SFTP                  |   –   |   ✅   |
+| FTP                   |   –   |   ✅   |
+| OpenStack Swift       |   –   |   ✅   |
+| Backblaze B2 (legacy) |   –   |   ✅   |
 
 ## Content
 
@@ -133,11 +133,11 @@ Upload and share the following media types from device file browser, drag and dr
 * Random button
 * List users
 
-| Social features | Free  | Lite  |  Pro  |
-| --------------- | :---: | :---: | :---: |
-| Followers       |   –   |   ✅   |   ✅   |
-| Likes           |   –   |   ✅   |   ✅   |
-| Notifications   |   –   |   ✅   |   ✅   |
+| Social features | Free  |  Pro  |
+| --------------- | :---: | :---: |
+| Followers       |   –   |   ✅   |
+| Likes           |   –   |   ✅   |
+| Notifications   |   –   |   ✅   |
 
 ## Security
 
@@ -152,10 +152,10 @@ Upload and share the following media types from device file browser, drag and dr
 * TLS verification on outgoing requests
 * Trusted proxies support (including Cloudflare)
 
-| Feature    | Free  | Lite  |  Pro  |
-| ---------- | :---: | :---: | :---: |
-| IP banning |   –   |   –   |   ✅   |
-| Stop words |   –   |   –   |   ✅   |
+| Feature    | Free  |  Pro  |
+| ---------- | :---: | :---: |
+| IP banning |   –   |   ✅   |
+| Stop words |   –   |   ✅   |
 
 ## Admin
 
@@ -189,36 +189,36 @@ Upload and share the following media types from device file browser, drag and dr
 * API settings (availability)
 * User profile view
 
-| Admin features                                                                                | Free  | Lite  |  Pro  |
-| --------------------------------------------------------------------------------------------- | :---: | :---: | :---: |
-| Guest API key                                                                                 |   ✅   |   ✅   |   ✅   |
-| Homepage style                                                                                |   ✅   |   ✅   |   ✅   |
-| Homepage cover images (slideshow)                                                             |   –   |   ✅   |   ✅   |
-| Homepage title & paragraph                                                                    |   –   |   ✅   |   ✅   |
-| Homepage call to action                                                                       |   –   |   ✅   |   ✅   |
-| Pages                                                                                         |   –   |   ✅   |   ✅   |
-| Lock NSFW editing                                                                             |   –   |   ✅   |   ✅   |
-| User min age required                                                                         |   –   |   ✅   |   ✅   |
-| User avatar max file size                                                                     |   –   |   ✅   |   ✅   |
-| User background max file size                                                                 |   –   |   ✅   |   ✅   |
-| Logo & branding                                                                               |   –   |   ✅   |   ✅   |
-| Logo favicon image                                                                            |   –   |   ✅   |   ✅   |
-| Logo type (vector, image, text)                                                               |   –   |   ✅   |   ✅   |
-| Logo height                                                                                   |   –   |   ✅   |   ✅   |
-| OAuth2 login providers (X, Facebook, Google, Discord, etc)                                    |   –   |   ✅   |   ✅   |
-| Hide "Powered by Chevereto" footer                                                            |   –   |   –   |   ✅   |
-| [Enabled languages](https://v5-admin.chevereto.com/settings/languages.html#enabled-languages) |   –   |   –   |   ✅   |
-| Routing (user, image, video, album)                                                           |   –   |   –   |   ✅   |
-| Routing root                                                                                  |   –   |   –   |   ✅   |
-| External services                                                                             |   –   |   –   |   ✅   |
-| Comments API (Disqus, JS)                                                                     |   –   |   –   |   ✅   |
-| Analytics code                                                                                |   –   |   –   |   ✅   |
-| Akismet spam protection                                                                       |   –   |   –   |   ✅   |
-| StopForumSpam spam protection                                                                 |   –   |   –   |   ✅   |
-| CAPTCHA (reCAPTCHA v2/v3, hCaptcha, Cloudflare Turnstile)                                     |   –   |   –   |   ✅   |
-| Configurable CAPTCHA threshold                                                                |   –   |   –   |   ✅   |
-| Shield by Project Arachnid                                                                    |   –   |   –   |   ✅   |
-| Banners                                                                                       |   –   |   –   |   ✅   |
+| Admin features                                                                                | Free  |  Pro  |
+| --------------------------------------------------------------------------------------------- | :---: | :---: |
+| Guest API key                                                                                 |   ✅   |   ✅   |
+| Homepage style                                                                                |   ✅   |   ✅   |
+| Homepage cover images (slideshow)                                                             |   –   |   ✅   |
+| Homepage title & paragraph                                                                    |   –   |   ✅   |
+| Homepage call to action                                                                       |   –   |   ✅   |
+| Pages                                                                                         |   –   |   ✅   |
+| Lock NSFW editing                                                                             |   –   |   ✅   |
+| User min age required                                                                         |   –   |   ✅   |
+| User avatar max file size                                                                     |   –   |   ✅   |
+| User background max file size                                                                 |   –   |   ✅   |
+| Logo & branding                                                                               |   –   |   ✅   |
+| Logo favicon image                                                                            |   –   |   ✅   |
+| Logo type (vector, image, text)                                                               |   –   |   ✅   |
+| Logo height                                                                                   |   –   |   ✅   |
+| OAuth2 login providers (X, Facebook, Google, Discord, etc)                                    |   –   |   ✅   |
+| Hide "Powered by Chevereto" footer                                                            |   –   |   ✅   |
+| [Enabled languages](https://v5-admin.chevereto.com/settings/languages.html#enabled-languages) |   –   |   ✅   |
+| Routing (user, image, video, album)                                                           |   –   |   ✅   |
+| Routing root                                                                                  |   –   |   ✅   |
+| External services                                                                             |   –   |   ✅   |
+| Comments API (Disqus, JS)                                                                     |   –   |   ✅   |
+| Analytics code                                                                                |   –   |   ✅   |
+| Akismet spam protection                                                                       |   –   |   ✅   |
+| StopForumSpam spam protection                                                                 |   –   |   ✅   |
+| CAPTCHA (reCAPTCHA v2/v3, hCaptcha, Cloudflare Turnstile)                                     |   –   |   ✅   |
+| Configurable CAPTCHA threshold                                                                |   –   |   ✅   |
+| Shield by Project Arachnid                                                                    |   –   |   ✅   |
+| Banners                                                                                       |   –   |   ✅   |
 
 ## Admin toggles
 
@@ -246,22 +246,22 @@ Upload and share the following media types from device file browser, drag and dr
 * Dump update query
 * Debug errors
 
-| Admin toggles                                                                               | Free  | Lite  |  Pro  |
-| ------------------------------------------------------------------------------------------- | :---: | :---: | :---: |
-| User sign up (disabled by default)                                                          |   ✅   |   ✅   |   ✅   |
-| User content delete                                                                         |   ✅   |   ✅   |   ✅   |
-| Consent screen (age gate)                                                                   |   –   |   ✅   |   ✅   |
-| User notify sign up                                                                         |   –   |   ✅   |   ✅   |
-| User email confirmation                                                                     |   –   |   ✅   |   ✅   |
-| User email for social login                                                                 |   –   |   ✅   |   ✅   |
-| Watermarks                                                                                  |   –   |   ✅   |   ✅   |
-| [Auto language](https://v5-admin.chevereto.com/settings/languages.html#auto-language)       |   –   |   –   |   ✅   |
-| [Language chooser](https://v5-admin.chevereto.com/settings/languages.html#language-chooser) |   –   |   –   |   ✅   |
-| SEO URLs (media and album)                                                                  |   –   |   –   |   ✅   |
-| Banners on NSFW                                                                             |   –   |   –   |   ✅   |
-| Upload moderation                                                                           |   –   |   –   |   ✅   |
-| Cookie law compliance                                                                       |   –   |   –   |   ✅   |
-| Flood protection                                                                            |   –   |   –   |   ✅   |
+| Admin toggles                                                                               | Free  |  Pro  |
+| ------------------------------------------------------------------------------------------- | :---: | :---: |
+| User sign up (disabled by default)                                                          |   ✅   |   ✅   |
+| User content delete                                                                         |   ✅   |   ✅   |
+| Consent screen (age gate)                                                                   |   –   |   ✅   |
+| User notify sign up                                                                         |   –   |   ✅   |
+| User email confirmation                                                                     |   –   |   ✅   |
+| User email for social login                                                                 |   –   |   ✅   |
+| Watermarks                                                                                  |   –   |   ✅   |
+| [Auto language](https://v5-admin.chevereto.com/settings/languages.html#auto-language)       |   –   |   ✅   |
+| [Language chooser](https://v5-admin.chevereto.com/settings/languages.html#language-chooser) |   –   |   ✅   |
+| SEO URLs (media and album)                                                                  |   –   |   ✅   |
+| Banners on NSFW                                                                             |   –   |   ✅   |
+| Upload moderation                                                                           |   –   |   ✅   |
+| Cookie law compliance                                                                       |   –   |   ✅   |
+| Flood protection                                                                            |   –   |   ✅   |
 
 ## System
 

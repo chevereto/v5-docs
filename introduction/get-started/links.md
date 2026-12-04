@@ -8,7 +8,7 @@ Dive into detailed documentation and resources specifically tailored for Chevere
 
 * [Chevereto V5 User manual](https://v5-user.chevereto.com/) - User guides for Chevereto V5.
 * [Chevereto V5 Admin manual](https://v5-admin.chevereto.com/) - Admin-specific documentation.
-* [Chevereto V5 Releases](https://releases.chevereto.com/4.X/) - Latest updates and changelogs.
+* [Chevereto V5 Releases](https://releases.chevereto.com/5.X/) - Latest updates and changelogs.
 
 ## General resources
 

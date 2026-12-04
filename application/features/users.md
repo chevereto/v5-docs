@@ -15,11 +15,11 @@ Multi-user support is available in all editions.
 * **User API** - Each user can upload through the API with their own key.
 * **Account security** - Two-Factor Authentication (2FA) and password recovery.
 
-Some user features depend on the edition. Followers, likes and notifications need Chevereto Lite or Pro. See [Compare editions](../../introduction/editions/compare.md#user).
+Some user features depend on the edition. Followers, likes and notifications need Chevereto Pro. See [Compare editions](../../introduction/editions/compare.md#user).
 
 ## Admin manual
 
-* [Dashboard users](https://v5-admin.chevereto.com/dashboard/users.html) - List, create and edit users.
-* [Users settings](https://v5-admin.chevereto.com/settings/users.html) - Signups, minimum age, email confirmation and other user options.
-* [Roles](https://v5-admin.chevereto.com/account/roles.html) - What each role can do.
-* [Give a user a role](https://v5-admin.chevereto.com/account/granting-roles.html) - Promote users to Manager or Administrator.
+* [Dashboard users](https://v5-admin.chevereto.com/dashboard/users) - List, create and edit users.
+* [Users settings](https://v5-admin.chevereto.com/settings/users) - Signups, minimum age, email confirmation and other user options.
+* [Roles](https://v5-admin.chevereto.com/account/roles) - What each role can do.
+* [Give a user a role](https://v5-admin.chevereto.com/account/granting-roles) - Promote users to Manager or Administrator.

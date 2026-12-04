@@ -13,12 +13,12 @@ Chevereto can store uploaded files on one or more external storage servers inste
 
 ## Storage APIs
 
-Local storage, Amazon S3, S3 compatible and Cloudflare R2 are available in all editions. Chevereto Pro adds Google Cloud Storage, Microsoft Azure, Alibaba Cloud OSS, SFTP, FTP, OpenStack Swift and Backblaze B2 (legacy). See [Compare editions](../../introduction/editions/compare.md#storage-apis).
+Local storage, Amazon S3, S3 compatible are available in all editions. The S3 compatible API works with many hosted and self-hosted services, such as Cloudflare R2, DigitalOcean Spaces, Wasabi, Backblaze B2, MinIO and Ceph.
 
-The S3 compatible API works with many hosted and self-hosted services, such as DigitalOcean Spaces, Wasabi, Backblaze B2, MinIO and Ceph.
+Chevereto Pro adds Google Cloud Storage, Microsoft Azure, Alibaba Cloud OSS, SFTP, FTP, OpenStack Swift and Backblaze B2 (legacy). See [Compare editions](../../introduction/editions/compare.md#storage-apis).
 
 ## Admin manual
 
-* [Upload storage](https://v5-admin.chevereto.com/features/upload-storage.html) - How upload storage works, storage URLs, CDN setup and provider guides.
-* [Upload storage settings](https://v5-admin.chevereto.com/settings/upload-storage.html) - Add and configure storages.
-* [Site storage settings](https://v5-admin.chevereto.com/settings/site-storage.html) - Storage for website assets.
+* [Storage providers](https://v5-admin.chevereto.com/integrations/storage-providers) - How upload storage works, storage URLs, CDN setup and provider guides.
+* [Upload storage settings](https://v5-admin.chevereto.com/settings/upload-storage) - Add and configure storages.
+* [Site storage settings](https://v5-admin.chevereto.com/settings/site-storage) - Storage for website assets.
