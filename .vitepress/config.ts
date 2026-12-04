@@ -17,6 +17,9 @@ export default defineConfig({
   // Serve and link pages without the `.html` suffix (GitHub Pages resolves `/foo` to `foo.html`).
   cleanUrls: true,
 
+  // Emit /sitemap.xml on build.
+  sitemap: { hostname: SITE_URL },
+
   // Canonical URL plus Open Graph / Twitter card tags for every page.
   transformHead: ({ pageData }) => {
     const path = pageData.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
