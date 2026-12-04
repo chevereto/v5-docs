@@ -1,12 +1,15 @@
 import { writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import { defineConfig } from 'vitepress'
-import { nav, sidebar } from './sidebar'
+import menu from './menu'
+import { buildNavigation } from './navigation'
 import { OG_HEIGHT, OG_WIDTH, ogImagePath, writeOgImages, type OgPage } from './og'
 import { GA_ID, GH_REPO, SITE_DESCRIPTION, SITE_TITLE, SITE_URL, TWITTER_SITE } from './site'
 
 // Pages seen by transformHead during the build; their social cards are rendered in buildEnd.
 const ogPages = new Map<string, OgPage>()
+
+const { nav, sidebar } = buildNavigation(menu)
 
 export default defineConfig({
   title: SITE_TITLE,
@@ -117,36 +120,7 @@ export default defineConfig({
   themeConfig: {
     logo: '/logo.svg',
 
-    nav: [
-      ...nav,
-      {
-        text: 'Resources',
-        items: [
-          {
-            text: 'Manuals',
-            items: [
-              { text: 'Admin manual', link: 'https://v5-admin.chevereto.com/' },
-              { text: 'User manual', link: 'https://v5-user.chevereto.com/' },
-            ],
-          },
-          {
-            text: 'Chevereto',
-            items: [
-              { text: 'Website', link: 'https://chevereto.com' },
-              { text: 'Community', link: 'https://chevereto.com/community/' },
-              { text: 'Discord', link: 'https://chevereto.com/go/discord' },
-            ],
-          },
-        ],
-      },
-      {
-        text: 'V5',
-        items: [
-          { text: 'V4 docs', link: 'https://v4-docs.chevereto.com/' },
-          { text: 'V3 docs', link: 'https://v3-docs.chevereto.com/' },
-        ],
-      },
-    ],
+    nav,
 
     sidebar,
 
