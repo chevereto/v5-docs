@@ -2,13 +2,17 @@
 
 If you want to run Chevereto on your own server, you need to install the self-hosted software.
 
+::: info Chevereto Cloud
+Don't want to manage servers? [Chevereto Cloud](https://cloud.chevereto.com) handles the infrastructure for you, with no installation required.
+:::
+
 ::: tip Installation service
-Get our [Chevereto installation service](https://chevereto.com/support) and we'll handle the installation, requirements, and configuration for you.
+Get our [installation service](https://chevereto.com/support) and we'll handle the installation, requirements, and configuration on your server for you.
 :::
 
 ## Install using Docker
 
-Docker is the recommended way to install Chevereto as it simplifies the process and provides a consistent environment.
+Docker is the recommended way to install Chevereto as it simplifies the process and provides a consistent environment for all requirements.
 
 * [Chevereto Docker](../../guides/docker/README.md) (all-in-one, multi-website setup)
 * [Chevereto Pure Docker](../../guides/docker/pure-docker.md)
@@ -23,9 +27,13 @@ If you prefer to install Chevereto on a VPS (Virtual Private Server), you can fo
 
 You can also install Chevereto using installer software available in many hosting control panels. Look for the following options:
 
+* [Chevereto at CloudPanel](https://www.cloudpanel.io/supported-applications/#:~:text=Chevereto)
+* [Chevereto at Dokploy](https://dokploy.com/templates/chevereto)
 * [Chevereto at EasyPanel](https://easypanel.io/docs/templates/chevereto)
 * [Chevereto at Installatron](https://installatron.com/chevereto)
+* [Chevereto at Softaculous](https://softaculous.com/apps/galleries/Chevereto)
 * [Chevereto at SwiftWave](https://swiftwave.org/docs/dashboard/swiftwave_app_store/)
+* [Chevereto on Railway](https://railway.com/deploy/chevereto)
 
 ## Install using Synology NAS
 
