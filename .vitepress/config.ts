@@ -145,6 +145,7 @@ export default defineConfig({
         text: 'V5',
         items: [
           { text: 'V4 docs', link: 'https://v4-docs.chevereto.com/' },
+          { text: 'V3 docs', link: 'https://v3-docs.chevereto.com/' },
         ],
       },
     ],
