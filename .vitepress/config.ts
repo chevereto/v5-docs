@@ -3,9 +3,8 @@ import { join } from 'node:path'
 import { defineConfig } from 'vitepress'
 import { nav, sidebar } from './sidebar'
 import { OG_HEIGHT, OG_WIDTH, ogImagePath, writeOgImages, type OgPage } from './og'
+import { SITE_TITLE, SITE_URL } from './site'
 
-const SITE_URL = 'https://v5-docs.chevereto.com'
-const SITE_TITLE = 'Chevereto V5 Docs'
 const SITE_DESCRIPTION = 'Image and Video hosting software'
 
 // Pages seen by transformHead during the build; their social cards are rendered in buildEnd.
