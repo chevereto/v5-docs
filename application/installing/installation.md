@@ -25,7 +25,13 @@ If you prefer to install Chevereto on a VPS (Virtual Private Server), you can fo
 * [Chevereto cPanel](../../guides/cpanel/README.md)
 * [Chevereto Plesk](../../guides/plesk/README.md)
 
-You can also install Chevereto using installer software available in many hosting control panels. Look for the following options:
+### Third-party installers
+
+::: warning
+The installers listed below are built and maintained by third parties. Chevereto isn't affiliated with them or involved in their development.
+:::
+
+Several hosting control panels and deployment platforms offer Chevereto through their app installers:
 
 * [Chevereto at CloudPanel](https://www.cloudpanel.io/supported-applications/#:~:text=Chevereto)
 * [Chevereto at Dokploy](https://dokploy.com/templates/chevereto)
@@ -35,9 +41,15 @@ You can also install Chevereto using installer software available in many hostin
 * [Chevereto at SwiftWave](https://swiftwave.org/docs/dashboard/swiftwave_app_store/)
 * [Chevereto on Railway](https://railway.com/deploy/chevereto)
 
-## Install using Synology NAS
+## User-provided guides
 
-If you are using a Synology NAS, you can follow the guide below to install Chevereto:
+::: warning
+The guides listed below are written and maintained by members of the community. Chevereto isn't affiliated with their authors or involved in their content.
+:::
+
+### Synology NAS
+
+If you're using a Synology NAS, you can follow this guide to install Chevereto:
 
 * [Chevereto Synology NAS](https://mariushosting.com/how-to-install-chevereto-on-your-synology-nas/) (Portainer)
 
