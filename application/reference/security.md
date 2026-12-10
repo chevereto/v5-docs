@@ -62,7 +62,7 @@ Chevereto uses [BCrypt](https://en.wikipedia.org/wiki/Bcrypt) cryptography to st
 
 ## reCAPTCHA
 
-Chevereto includes support for [reCAPTCHA](https://v5-admin.chevereto.com/settings/external-services.html#recaptcha) which helps to prevent bots from signing up and try to brute-force a user password.
+Chevereto includes support for [reCAPTCHA](https://v5-admin.chevereto.com/settings/external-services#captcha) which helps to prevent bots from signing up and try to brute-force a user password.
 
 ## Daily Invalid Requests
 

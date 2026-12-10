@@ -13,7 +13,7 @@ To install Chevereto on Plesk you need to use the release package and Plesk's fi
 ![File Manager](../../src/manuals/plesk/file-manager.png)
 
 * Click on the **Plus button** and select **Upload File**
-* Upload the release zip file that you downloaded following [using release package](../../application/installing/installation.md#using-release-package) instructions
+* Upload the release zip file that you downloaded following [using release package](../../application/installing/installation.md#install-using-release-package) instructions
 * **Click** on the uploaded zip file file and select **Extract**
 
 ![File Manager Extract](../../src/manuals/plesk/file-manager-extract.png)

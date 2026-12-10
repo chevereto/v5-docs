@@ -10,7 +10,7 @@ To install Chevereto on cPanel you need to use the release package and cPanel's 
 
 * Navigate to your home `/home/user/` home directory
 * Click on **Upload** and on **Select File**
-* Upload the release zip file that you downloaded following [using release package](../../application/installing/installation.md#using-release-package) instructions
+* Upload the release zip file that you downloaded following [using release package](../../application/installing/installation.md#install-using-release-package) instructions
 * Once uploaded, go back to the file manager at `/home/user/` directory
 * Right-click on the zip file file and select **Extract**
 

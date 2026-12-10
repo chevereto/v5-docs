@@ -15,4 +15,4 @@ API V1 also supports authorization by passing the `key` parameter in the request
 ## API keys
 
 - Users can generate API keys at `/settings/api`.
-- Admin user can set the public API key for guest uploads at the [Dashboard panel](https://v5-admin.chevereto.com/settings/guest-api.html#public-api-key).
+- Admin user can set the public API key for guest uploads at the [Dashboard panel](https://v5-admin.chevereto.com/settings/api#public-api-key).
