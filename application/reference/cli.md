@@ -176,6 +176,23 @@ To reset the password for user "rodolfo" with a custom password:
 app/bin/cli -C password-reset -u rodolfo -x mypassword
 ```
 
+### Schwager
+
+The `schwager` command generates the API documentation using [Schwager](https://chevere.org/packages/schwager). It creates a YAML spec and a matching HTML page for each API.
+
+```sh
+app/bin/cli -C schwager
+```
+
+The files are written to the Chevereto root folder.
+
+| File               | Description                    |
+| ------------------ | ------------------------------ |
+| `api.yaml`         | API spec                       |
+| `api.html`         | API documentation page         |
+| `api-tenants.yaml` | Tenants API spec               |
+| `api-tenants.html` | Tenants API documentation page |
+
 ### Setting get
 
 The `setting-get` command retrieves the target database setting key value.
