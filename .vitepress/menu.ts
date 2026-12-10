@@ -97,8 +97,13 @@ export default {
     },
 
     api: {
+      '5/': 'API V5',
       '4/': 'API V4',
       '1/': 'API V1',
+    },
+    'api/5': {
+      'README.md': 'Overview',
+      'authorization.md': 'Authorization',
     },
     'api/4': {
       'authorization.md': 'Authorization',
