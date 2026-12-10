@@ -110,6 +110,7 @@ export default {
       'tenants.md': 'Tenants',
     },
     'api/1': {
+      'authorization.md': 'Authorization',
       'file-upload.md': 'File upload',
     },
 

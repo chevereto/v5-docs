@@ -2,7 +2,7 @@
 sidebarDepth: 3
 ---
 
-# Authorization (API V1)
+# Authorization
 
 API V1 supports header authorization by passing the `X-API-Key` header with an API key.
 
