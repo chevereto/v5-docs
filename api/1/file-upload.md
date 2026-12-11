@@ -2,7 +2,7 @@
 sidebarDepth: 3
 ---
 
-# File upload API
+# File upload
 
 Chevereto API enables programmatic file uploads, allowing you to seamlessly integrate our uploading functionality into your own applications.
 

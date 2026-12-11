@@ -2,15 +2,17 @@
 sidebarDepth: 3
 ---
 
-# Tenants API
+# Authorization
 
-The Tenants API allows you to manage tenants in a multi-tenant Chevereto installation.
+The Tenants API requires header authorization by passing the `X-API-Key` header with a Tenants API key.
 
-The endpoints are documented in the [Tenants API reference](https://schwager.chevereto.com/latest/tenants-api.html) ([API V5](../5/README.md#tenants-api)).
+```plain
+X-API-Key: chv_key_here
+```
 
-## Authorization
+## API keys
 
-The Tenants API **requires** a key which can be generated using the [Tenants CLI tool](../../application/reference/cli.md#create-tenants-api-key).
+- System administrators can generate keys for the Tenants API using Tenants CLI. See [Create Tenants API key](../../application/reference/cli.md#create-tenants-api-key).
 
 ## Request signing
 

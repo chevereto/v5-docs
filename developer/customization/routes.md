@@ -145,7 +145,7 @@ When the website is in private mode, guests trying to access your custom routes 
 
 ## API V5 routes
 
-Requests starting with `/api/5/` are handled by a separate router, defined at `app/routes/api/5/`. These routes are not part of the override system.
+Requests starting with `/api/` are handled by a separate router, defined at `app/routes/api/5/`. These routes are not part of the override system.
 
 To add your own API endpoints, add a [web route](#add-a-new-route) that responds with JSON.
 
