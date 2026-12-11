@@ -2,19 +2,7 @@
 sidebarDepth: 3
 ---
 
-# Authorization
-
-The Tenants API requires header authorization by passing the `X-API-Key` header with a Tenants API key.
-
-```plain
-X-API-Key: chv_key_here
-```
-
-## API keys
-
-- System administrators can generate keys for the Tenants API using Tenants CLI. See [Create Tenants API key](../../application/reference/cli.md#create-tenants-api-key).
-
-## Request signing
+# Request signing
 
 All requests to the Tenants API **must** include an `X-Signature` header containing an HMAC SHA256 signature of the request body.
 

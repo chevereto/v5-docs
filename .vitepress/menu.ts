@@ -4,7 +4,7 @@ import type { Menu } from './navigation'
  * Site menu: top nav and sidebar entries. Logic lives in navigation.ts.
  *
  * Every label map lists `page.md` files and `folder/` subfolders: the key order
- * is the menu order. Any .md file or folder on disk that is not listed is still
+ * is the menu order. A key that is a URL adds an external link at that spot. Any .md file or folder on disk that is not listed is still
  * shown, appended alphabetically, using its frontmatter `title` or first `# H1`.
  */
 export default {
@@ -98,18 +98,19 @@ export default {
 
     api: {
       'README.md': 'Overview',
-      'authorization.md': 'Authorization',
+      'https://schwager.chevereto.com/latest/api.html': 'Reference',
       'tenants/': 'Tenants API',
       '1/': 'API V1 (legacy)',
     },
     'api/tenants': {
       'README.md': 'Overview',
-      'authorization.md': 'Authorization',
+      'signing.md': 'Request signing',
+      'https://schwager.chevereto.com/latest/tenants-api.html': 'Reference',
     },
     'api/1': {
       'README.md': 'Overview',
-      'authorization.md': 'Authorization',
       'file-upload.md': 'File upload',
+      'migrate.md': 'Migrate to V5',
     },
 
     guides: {
@@ -157,7 +158,7 @@ export default {
    * title, placed where the first root page is. Their pages keep their URLs.
    */
   rootGroups: {
-    api: 'API',
+    api: 'API V5',
   },
 
   /**

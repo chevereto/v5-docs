@@ -23,6 +23,9 @@ export interface Menu {
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const ignored = new Set(['node_modules', 'public', 'src'])
 
+/** Label keys that are URLs are external links, not files on disk. */
+const isUrl = (key: string) => /^https?:\/\//.test(key)
+
 /** Turn a source path like `guides/docker/README.md` into a route like `/guides/docker/`. */
 export function toLink(rel: string): string {
   return '/' + rel.replace(/(^|\/)README\.md$/, '$1').replace(/\.md$/, '')
@@ -59,7 +62,7 @@ export function buildNavigation(menu: Menu): {
       .readdirSync(abs, { withFileTypes: true })
       .filter((d) => !d.name.startsWith('.') && !ignored.has(d.name))
       .flatMap((d) => (d.isDirectory() ? [d.name + '/'] : d.name.endsWith('.md') ? [d.name] : []))
-    const configured = Object.keys(labels(dir) ?? {}).filter((k) => onDisk.includes(k))
+    const configured = Object.keys(labels(dir) ?? {}).filter((k) => isUrl(k) || onDisk.includes(k))
     const rest = onDisk.filter((k) => !configured.includes(k)).sort()
     return [...configured, ...rest]
   }
@@ -68,6 +71,7 @@ export function buildNavigation(menu: Menu): {
     return entries(dir).map((entry) => {
       const rel = dir ? `${dir}/${entry}` : entry
       const label = labels(dir)?.[entry]
+      if (isUrl(entry)) return { text: label ?? entry, link: entry }
       if (entry.endsWith('/')) {
         const sub = rel.slice(0, -1)
         return { text: label ?? entry.slice(0, -1), collapsed, items: items(sub, collapsed) }

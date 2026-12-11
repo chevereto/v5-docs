@@ -14,7 +14,7 @@ The following settings are encrypted in the database:
 
 | Setting                                                                                                                       | Key                                |
 | ----------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
-| [API V1 key (public)](../../api/1/authorization.md)                                                                           | api_v1_key                         |
+| [API V1 key (public)](../../api/1/README.md#api-keys)                                                                         | api_v1_key                         |
 | [Email SMTP server](https://v5-admin.chevereto.com/integrations/email-providers#smtp)                                         | email_smtp_server                  |
 | Email SMTP port                                                                                                               | email_smtp_server_port             |
 | [Email SMTP username](https://v5-admin.chevereto.com/integrations/email-providers#smtp)                                       | email_smtp_server_username         |
