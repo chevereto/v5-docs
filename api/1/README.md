@@ -7,7 +7,7 @@ sidebarDepth: 3
 The API V1 allows you to programmatically upload files to Chevereto installations.
 
 ::: warning
-This API has been deprecated and is considered legacy. Use [API V5](../README.md) for new integrations, and see [Migrate to V5](migrate.md) to move existing ones.
+This API has been deprecated and is considered legacy. Use the [API](../README.md) for new integrations, and see [Migrate to V5](migrate.md) to move existing ones.
 :::
 
 ## Authorization

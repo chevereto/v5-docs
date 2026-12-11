@@ -4,7 +4,7 @@ sidebarDepth: 3
 
 # Migrate to V5
 
-API V5 replaces the API V1 [file upload](./file-upload.md) with `POST /api/files`. The same API keys work in both.
+[API V5](../README.md) replaces the API V1 [file upload](./file-upload.md) with `POST /api/files`. The same API keys work in both.
 
 ## Request
 

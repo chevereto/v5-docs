@@ -158,7 +158,7 @@ export default {
    * title, placed where the first root page is. Their pages keep their URLs.
    */
   rootGroups: {
-    api: 'API V5',
+    api: 'API',
   },
 
   /**

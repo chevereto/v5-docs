@@ -6,6 +6,10 @@ sidebarDepth: 3
 
 Chevereto API enables programmatic file uploads, allowing you to seamlessly integrate our uploading functionality into your own applications.
 
+::: warning
+This API has been deprecated and is considered legacy. Use the [API](../README.md) for new integrations, and see [Migrate to V5](migrate.md) to move existing ones.
+:::
+
 ## Request method
 
 API V1 calls can be made using POST or GET request methods.

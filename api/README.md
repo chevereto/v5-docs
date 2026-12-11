@@ -2,13 +2,13 @@
 sidebarDepth: 3
 ---
 
-# API V5
+# API
 
 The API allows you to programmatically manage Chevereto resources.
 
 | API                              | Use it for                                                         | Status                                 |
 | -------------------------------- | ------------------------------------------------------------------ | -------------------------------------- |
-| API V5 (this page)               | Apps and scripts that manage resources on behalf of a user         | <Badge type="tip" text="latest" />     |
+| API (this page)                  | Apps and scripts that manage resources on behalf of a user         | <Badge type="tip" text="latest" />     |
 | [Tenants API](tenants/README.md) | Managing tenants in a multi-tenant installation                    | <Badge type="tip" text="latest" />     |
 | [API V1](1/README.md)            | Existing integrations that upload files. Don't use it for new ones | <Badge type="warning" text="legacy" /> |
 
@@ -50,7 +50,7 @@ curl --fail-with-body -X POST \
 
 The API reference is published at [schwager.chevereto.com](https://schwager.chevereto.com). Chevereto installations also include the API reference and specification files.
 
-| Resource                                                        | Description      | Version                            |
-| --------------------------------------------------------------- | ---------------- | ---------------------------------- |
-| [API reference](https://schwager.chevereto.com/latest/api.html) | API V5 reference | <Badge type="tip" text="latest" /> |
-| [api.yaml](https://schwager.chevereto.com/latest/api.yaml)      | API V5 spec      | <Badge type="tip" text="latest" /> |
+| Resource                                                        | Description   | Version                            |
+| --------------------------------------------------------------- | ------------- | ---------------------------------- |
+| [API reference](https://schwager.chevereto.com/latest/api.html) | API reference | <Badge type="tip" text="latest" /> |
+| [api.yaml](https://schwager.chevereto.com/latest/api.yaml)      | API spec      | <Badge type="tip" text="latest" /> |

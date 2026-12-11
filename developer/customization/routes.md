@@ -9,7 +9,7 @@ You can add your own routes, or override the ones that ship with Chevereto, with
 | `app/legacy/routes/`             | Built-in web routes, one file per route |
 | `app/legacy/routes/overrides/`   | Your custom routes and overrides        |
 | `content/legacy/themes/Peafowl/` | Theme views rendered by routes          |
-| `app/routes/api/5/`              | [API V5](#api-v5-routes) routes         |
+| `app/routes/api/5/`              | [API](#api-routes) routes               |
 
 ## How routing works
 
@@ -143,7 +143,7 @@ return function (Handler $handler) {
 When the website is in private mode, guests trying to access your custom routes are redirected to the login page.
 :::
 
-## API V5 routes
+## API routes
 
 Requests starting with `/api/` are handled by a separate router, defined at `app/routes/api/5/`. These routes are not part of the override system.
 
