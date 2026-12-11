@@ -6,7 +6,7 @@ sidebarDepth: 3
 
 The Tenants API allows you to manage tenants in a multi-tenant Chevereto installation.
 
-The endpoints are documented in the [Tenants API reference](https://schwager.chevereto.com/latest/api-tenants.html) ([API V5](../5/README.md#tenants-api)).
+The endpoints are documented in the [Tenants API reference](https://schwager.chevereto.com/latest/tenants-api.html) ([API V5](../5/README.md#tenants-api)).
 
 ## Authorization
 

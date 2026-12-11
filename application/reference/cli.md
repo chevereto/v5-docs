@@ -190,8 +190,8 @@ The files are written to the Chevereto root folder.
 | ------------------ | ------------------------------ |
 | `api.yaml`         | API spec                       |
 | `api.html`         | API documentation page         |
-| `api-tenants.yaml` | Tenants API spec               |
-| `api-tenants.html` | Tenants API documentation page |
+| `tenants-api.yaml` | Tenants API spec               |
+| `tenants-api.html` | Tenants API documentation page |
 
 ### Setting get
 

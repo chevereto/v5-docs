@@ -21,8 +21,8 @@ The API V5 reference is generated with [Schwager](https://chevere.org/packages/s
 
 | Resource                                                                        | Description           | Version                            |
 | ------------------------------------------------------------------------------- | --------------------- | ---------------------------------- |
-| [Tenants API reference](https://schwager.chevereto.com/latest/api-tenants.html) | Tenants API reference | <Badge type="tip" text="latest" /> |
-| [api-tenants.yaml](https://schwager.chevereto.com/latest/api-tenants.yaml)      | Tenants API spec      | <Badge type="tip" text="latest" /> |
+| [Tenants API reference](https://schwager.chevereto.com/latest/tenants-api.html) | Tenants API reference | <Badge type="tip" text="latest" /> |
+| [tenants-api.yaml](https://schwager.chevereto.com/latest/tenants-api.yaml)      | Tenants API spec      | <Badge type="tip" text="latest" /> |
 
 The same files can be generated for your installation with the [Schwager CLI command](../../application/reference/cli.md#schwager).
 
