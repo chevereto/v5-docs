@@ -4,7 +4,7 @@ sidebarDepth: 3
 
 # Migrate to V5
 
-API V5 replaces the API V1 [file upload](file-upload.md) with `POST /api/files`. The same API keys work in both.
+API V5 replaces the API V1 [file upload](./file-upload.md) with `POST /api/files`. The same API keys work in both.
 
 ## Request
 
@@ -38,7 +38,7 @@ curl --fail-with-body -X POST \
 | `expiration`           | `expiration`    |                                  |
 | `nsfw`                 | `nsfw`          |                                  |
 | `use_file_date`        | `use_file_date` |                                  |
-| `width`                |                 | No equivalent.                   |
+| `width`                | `width`         |                                  |
 | `format`               |                 | Responses are always JSON.       |
 
 ## Response
