@@ -47,7 +47,7 @@ features:
     title: API
     details: Upload files and manage tenants programmatically with the Chevereto API.
     link: /api/
-    linkText: API reference
+    linkText: API
 ---
 
 <div class="home-showcase">
