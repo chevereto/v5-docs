@@ -97,13 +97,10 @@ export default {
     },
 
     api: {
-      '5/': 'API',
-      'tenants/': 'Tenants API',
-      '1/': 'API V1 (legacy)',
-    },
-    'api/5': {
       'README.md': 'Overview',
       'authorization.md': 'Authorization',
+      'tenants/': 'Tenants API',
+      '1/': 'API V1 (legacy)',
     },
     'api/tenants': {
       'README.md': 'Overview',
@@ -153,6 +150,14 @@ export default {
    */
   embeds: {
     guides: { into: 'application', after: 'installing/' },
+  },
+
+  /**
+   * Sections whose root pages are shown in the sidebar as a group with this
+   * title, placed where the first root page is. Their pages keep their URLs.
+   */
+  rootGroups: {
+    api: 'API',
   },
 
   /**

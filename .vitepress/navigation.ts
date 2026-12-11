@@ -14,6 +14,8 @@ export interface Menu {
   folders: Record<string, Labels>
   /** Sections shown as a group inside another section's sidebar, after the given entry. */
   embeds: Record<string, { into: string; after: string }>
+  /** Sections whose root pages are grouped in the sidebar under the given title. */
+  rootGroups?: Record<string, string>
   /** Top nav: a section name, or a hand-written nav item. */
   nav: (string | DefaultTheme.NavItem)[]
 }
@@ -79,7 +81,14 @@ export function buildNavigation(menu: Menu): {
 
   /** A section's sidebar, with the sections embedded into it (their subgroups start collapsed). */
   function sectionItems(section: string): DefaultTheme.SidebarItem[] {
-    const list = items(section)
+    let list = items(section)
+    const groupTitle = menu.rootGroups?.[section]
+    if (groupTitle) {
+      const pages = list.filter((item) => item.link)
+      const at = list.findIndex((item) => item.link)
+      list = list.filter((item) => !item.link)
+      if (pages.length) list.splice(at, 0, { text: groupTitle, collapsed: false, items: pages })
+    }
     for (const [embedded, { into, after }] of Object.entries(menu.embeds)) {
       if (into !== section || !sections.includes(embedded)) continue
       const group = { text: sectionLabel(embedded), collapsed: false, items: items(embedded, true) }

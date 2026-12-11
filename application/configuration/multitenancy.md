@@ -37,7 +37,7 @@ CHEVERETO_PROVIDER_URL=your_provider_url
 CHEVERETO_TENANTS_API_REQUEST_SECRET=your_request_secret
 ```
 
-* `CHEVERETO_TENANTS_API_REQUEST_SECRET` is used to sign and verify requests to the [Tenants API](../../api/4/tenants.md). When configured, all API requests must include a valid signature.
+* `CHEVERETO_TENANTS_API_REQUEST_SECRET` is used to sign and verify requests to the [Tenants API](../../api/tenants/README.md). When configured, all API requests must include a valid signature.
 
 ### SaaS context
 
@@ -135,7 +135,7 @@ app/bin/tenants -C api:key:delete --name "My Key"
 
 ## Hardening the Tenants API
 
-Access to the [Tenants API](../../api/4/tenants.md) can be restricted by IP address or network range using `CHEVERETO_TENANTS_API_ALLOW_LIST`.
+Access to the [Tenants API](../../api/tenants/README.md) can be restricted by IP address or network range using `CHEVERETO_TENANTS_API_ALLOW_LIST`.
 
 All API keys are cryptographically signed with `CHEVERETO_TENANTS_API_KEY_SECRET`. Only keys generated through the [Tenants CLI](../../application/reference/cli.md#create-tenants-api-key) contain valid signatures and will be accepted by the API.
 

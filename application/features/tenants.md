@@ -16,10 +16,10 @@ Multitenancy is meant for service providers and organizations that run many Chev
 * **SaaS context** - Hide or disable features that would let tenants affect each other or the host system, such as self-upgrades and system information.
 * **Shared background jobs** - A single jobs worker handles background tasks for all tenants.
 * **One update for all** - Update Chevereto once and apply database migrations to every tenant with one command.
-* **Tenants CLI and API** - Create, edit, enable, disable and delete tenants from the command line or through the [Tenants API](../../api/4/tenants.md).
+* **Tenants CLI and API** - Create, edit, enable, disable and delete tenants from the command line or through the [Tenants API](../../api/tenants/README.md).
 
 ## Configuration
 
 * [Multitenancy](../configuration/multitenancy.md) - Enable multitenancy, manage plans and tenants, run jobs and apply updates.
-* [Tenants API](../../api/4/tenants.md) - Manage tenants over HTTP.
+* [Tenants API](../../api/tenants/README.md) - Manage tenants over HTTP.
 * [Tenants CLI](../reference/cli.md#tenants-cli) - Command reference for the tenants console.

@@ -108,7 +108,7 @@ For `CHEVERETO_HOSTNAME` it refers to the network identifier and it supports hos
 `CHEVERETO_INTERNAL_HOSTNAME` is the hostname used to reach the application from inside the network (e.g., the container service name). Requests to this hostname are treated like requests to `localhost`:
 
 * With `CHEVERETO_SERVICING=docker`, requests to this hostname (or to `host.docker.internal`) resolve to `CHEVERETO_HOSTNAME`.
-* It can reach the [Tenants API](../../api/4/tenants.md) and its internal config endpoint.
+* It can reach the [Tenants API](../../api/tenants/README.md) and its internal config endpoint.
 
 ## Encryption key
 
@@ -189,9 +189,9 @@ Environment variables for configuring multi-tenancy.
 | CHEVERETO_TENANT_ENFORCED            | {}       |
 | CHEVERETO_TENANT                     |          |
 
-* `CHEVERETO_TENANTS_API_REQUEST_SECRET` is used to sign requests to the [Tenants API](../../api/4/tenants.md).
-* `CHEVERETO_TENANTS_API_KEY_SECRET` is used to sign generated keys for the [Tenants API](../../api/4/tenants.md).
-* `CHEVERETO_TENANTS_API_IP_ALLOW_LIST` is used to restrict access to the [Tenants API](../../api/4/tenants.md) by IP address or network.
+* `CHEVERETO_TENANTS_API_REQUEST_SECRET` is used to sign requests to the [Tenants API](../../api/tenants/README.md).
+* `CHEVERETO_TENANTS_API_KEY_SECRET` is used to sign generated keys for the [Tenants API](../../api/tenants/README.md).
+* `CHEVERETO_TENANTS_API_IP_ALLOW_LIST` is used to restrict access to the [Tenants API](../../api/tenants/README.md) by IP address or network.
 * `CHEVERETO_TENANTS_DB_ISOLATION_MODE` defines the database isolation mode for tenants, which can be either `database` (each tenant has its own database) or `prefix` (tenants share a database with table name prefixes).
 * `CHEVERETO_TENANT_ENFORCED` is a JSON object that defines which variables will be enforced (overridden) for the multi-tenant context.
 * `CHEVERETO_TENANT` is intended to be used to pass the current tenant id for CLI.
