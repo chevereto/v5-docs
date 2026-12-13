@@ -50,7 +50,7 @@ curl --fail-with-body -X POST \
 
 The API reference is published at [schwager.chevereto.com](https://schwager.chevereto.com). Chevereto installations also include the API reference and specification files.
 
-| Resource                                                        | Description   | Version                            |
-| --------------------------------------------------------------- | ------------- | ---------------------------------- |
-| [API reference](https://schwager.chevereto.com/latest/api.html) | API reference | <Badge type="tip" text="latest" /> |
-| [api.yaml](https://schwager.chevereto.com/latest/api.yaml)      | API spec      | <Badge type="tip" text="latest" /> |
+| Resource                                                   | Description   | Version                            |
+| ---------------------------------------------------------- | ------------- | ---------------------------------- |
+| [api.html](https://schwager.chevereto.com/latest/api.html) | API reference | <Badge type="tip" text="latest" /> |
+| [api.yaml](https://schwager.chevereto.com/latest/api.yaml) | API spec      | <Badge type="tip" text="latest" /> |
