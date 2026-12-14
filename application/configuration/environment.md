@@ -256,10 +256,13 @@ Environment variables for the context where Chevereto system is being provided. 
 
 When one of these toggles is `0`, its dashboard settings are locked to fixed values:
 
+* `CHEVERETO_ENABLE_BANNERS` turns off showing banners on NSFW content.
+* `CHEVERETO_ENABLE_EXTERNAL_SERVICES` resets comments to the built-in `js` option and clears the custom comment code, Disqus keys and analytics code.
 * `CHEVERETO_ENABLE_GUESTS` turns off the guest API, guest uploads and guest albums.
 * `CHEVERETO_ENABLE_HOMEPAGE_CUSTOM` locks the homepage cover image, title, paragraph and call to action to the defaults.
 * `CHEVERETO_ENABLE_MANUALS_CUSTOM` keeps the user and admin manuals on and points them to the default URLs (custom manual URLs are cleared).
 * `CHEVERETO_ENABLE_NSFW_CONTROLS` turns off `image_lock_nsfw_editing`, the setting that stops users from editing the NSFW flag of their content.
+* `CHEVERETO_ENABLE_STOPWORDS` clears the stop words list.
 * `CHEVERETO_ENABLE_USERS_CUSTOM` locks these user settings: minimum age `0`, avatar max size `1` MB, background max size `2` MB, signup notifications off, and email confirmation required (including for social login signups).
 
 ## Limits

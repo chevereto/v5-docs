@@ -219,6 +219,12 @@
   box-shadow: 0 30px 80px -30px rgba(0, 110, 219, 0.5);
 }
 
+/* Theme-specific images: ![alt](img.avif){.light-only} / {.dark-only} */
+html:not(.dark) .dark-only,
+html.dark .light-only {
+  display: none !important;
+}
+
 /* Home guides section */
 .home-guides {
   position: relative;

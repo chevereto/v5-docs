@@ -52,7 +52,8 @@ features:
 
 <div class="home-showcase">
 
-![Chevereto screen](./src/screens/user-listing-selected.webp)
+![Chevereto screen](./src/screens/user-listing-selected_blanco.avif){.light-only}
+![Chevereto screen](./src/screens/user-listing-selected_dark.avif){.dark-only}
 
 </div>
 
@@ -121,11 +122,9 @@ Got a `Something went wrong` message? Don't panic and check our [Troubleshooting
 
 Go to [chevereto.com/support](https://chevereto.com/support).
 
-### <svg class="home-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> Links
+### <svg class="home-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg> What's new in 5.0
 
-* [Website](https://chevereto.com)
-* [Releases](https://releases.chevereto.com)
-* [All resources](introduction/get-started/links.md)
+Pachuco brings a new JSON API, roles and permissions, libvips, JPEG XL and a refreshed interface. See the [5.0 changelog](introduction/changelog/5.0.md) or the [release notes](https://releases.chevereto.com/5.X/).
 
 </div>
 
