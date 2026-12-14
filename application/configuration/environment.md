@@ -217,6 +217,7 @@ Environment variables for the context where Chevereto system is being provided. 
 | CHEVERETO_ENABLE_FAVICON                    | 1       |
 | CHEVERETO_ENABLE_FOLLOWERS                  | 1       |
 | CHEVERETO_ENABLE_FORCE_POWERED_BY_FOOTER    | 0       |
+| CHEVERETO_ENABLE_GUESTS                     | 1       |
 | CHEVERETO_ENABLE_HOMEPAGE_CUSTOM            | 1       |
 | CHEVERETO_ENABLE_HTACCESS_CHECK             | 0       |
 | CHEVERETO_ENABLE_IP_BANS                    | 1       |
@@ -225,6 +226,7 @@ Environment variables for the context where Chevereto system is being provided. 
 | CHEVERETO_ENABLE_LOCAL_STORAGE              | 1       |
 | CHEVERETO_ENABLE_LOGIN_PROVIDERS            | 1       |
 | CHEVERETO_ENABLE_LOGO_CUSTOM                | 1       |
+| CHEVERETO_ENABLE_MANUALS_CUSTOM             | 1       |
 | CHEVERETO_ENABLE_MODERATION                 | 1       |
 | CHEVERETO_ENABLE_NEWS_CHECK                 | 1       |
 | CHEVERETO_ENABLE_NOTIFICATIONS              | 1       |
@@ -237,7 +239,6 @@ Environment variables for the context where Chevereto system is being provided. 
 | CHEVERETO_ENABLE_SEO_ALBUM_URL              | 1       |
 | CHEVERETO_ENABLE_SEO_IMAGE_URL              | 1       |
 | CHEVERETO_ENABLE_SERVICE_AKISMET            | 1       |
-| CHEVERETO_ENABLE_SERVICE_MODERATECONTENT    | 0       |
 | CHEVERETO_ENABLE_SERVICE_PROJECTARACHNID    | 1       |
 | CHEVERETO_ENABLE_SERVICE_STOPFORUMSPAM      | 1       |
 | CHEVERETO_ENABLE_STOPWORDS                  | 1       |
@@ -255,7 +256,9 @@ Environment variables for the context where Chevereto system is being provided. 
 
 When one of these toggles is `0`, its dashboard settings are locked to fixed values:
 
+* `CHEVERETO_ENABLE_GUESTS` turns off the guest API, guest uploads and guest albums.
 * `CHEVERETO_ENABLE_HOMEPAGE_CUSTOM` locks the homepage cover image, title, paragraph and call to action to the defaults.
+* `CHEVERETO_ENABLE_MANUALS_CUSTOM` keeps the user and admin manuals on and points them to the default URLs (custom manual URLs are cleared).
 * `CHEVERETO_ENABLE_NSFW_CONTROLS` turns off `image_lock_nsfw_editing`, the setting that stops users from editing the NSFW flag of their content.
 * `CHEVERETO_ENABLE_USERS_CUSTOM` locks these user settings: minimum age `0`, avatar max size `1` MB, background max size `2` MB, signup notifications off, and email confirmation required (including for social login signups).
 
