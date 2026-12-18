@@ -1,6 +1,6 @@
 # Install Chevereto on VPS
 
-Collection of bash scripts to install Chevereto in any VPS (Virtual Private Server).
+Bash scripts to install Chevereto in any VPS (Virtual Private Server) running Ubuntu or Debian.
 
 ::: tip Installation service available
 Get our [installation service](https://chevereto.com/support) and we'll handle the installation, requirements, and configuration on your server for you.
@@ -8,132 +8,48 @@ Get our [installation service](https://chevereto.com/support) and we'll handle t
 
 ## Repository
 
-We have a GitHub repository with all the commands we will need. Check the repository at [chevereto/vps](https://github.com/chevereto/vps) for instructions.
+The scripts and their full documentation live at [chevereto/vps](https://github.com/chevereto/vps/tree/5.0#readme). Check it for the stack details, script notes and extra scripts (Cloudflare remote IP, get, wipe leftovers).
 
-## Stack
+## Quick start
 
-* PHP
-* Apache HTTP Web server
-* MySQL Server
-* Composer
-* FFmpeg
-* Certbot
-* ExifTool
-* exiftran
+Root login to your VPS and run the following commands.
 
-## Instructions
+### 1. Prepare
 
-* Root login to your VPS
-* Run the following script(s)
+Install the system stack. Ubuntu LTS 26.04 is recommended, change `26.04` to match your system (available 20.04, 22.04, 24.04 and 26.04):
 
-## Ubuntu
+```sh
+bash <(curl -s https://raw.githubusercontent.com/chevereto/vps/5.0/ubuntu/26.04/prepare.sh)
+```
 
-> **Note**: Ubuntu LTS 24.04 is recommended. If you run other system you may need to alter the scripts. Feel free to contribute.
+For Debian 12 use:
 
-### Prepare
+```sh
+bash <(curl -s https://raw.githubusercontent.com/chevereto/vps/5.0/debian/12/prepare.sh)
+```
 
-The [prepare.sh](https://github.com/chevereto/vps/blob/4.3/ubuntu/24.04/prepare.sh) script install the system stack on Ubuntu.
-
-Reboot the VPS to make sure to apply any pending kernel updates:
+Reboot the VPS to apply any pending kernel updates:
 
 ```sh
 systemctl reboot
 ```
 
-Make sure to change `24.04` to match your Ubuntu LTS (available 20.04, 22.04 and 24.04).
+### 2. New
+
+Download Chevereto and configure the server for it:
 
 ```sh
-bash <(curl -s https://raw.githubusercontent.com/chevereto/vps/4.3/ubuntu/24.04/prepare.sh)
+bash <(curl -s https://raw.githubusercontent.com/chevereto/vps/5.0/common/new.sh)
 ```
 
-This message will be shown on success:
+### 3. HTTPS
 
-```plain
-[OK] Stack ready for Chevereto!
-```
-
-## Common
-
-* The scripts at `common/` will work under any unix-like system
-* Requires `curl` and `unzip`
-
-### New
-
-The [new.sh](https://github.com/chevereto/vps/blob/4.3/common/new.sh) script downloads Chevereto and configures Apache HTTP Web server, MySQL, CRON and FFmpeg. Its purpose is to prepare for [Chevereto Installation](https://v4-docs.chevereto.com/application/installing/installation.html).
-
-This is intended to brand new installations and it should run after [prepare](#prepare) as it assumes that the system stack is ready.
-
-```sh
-bash <(curl -s https://raw.githubusercontent.com/chevereto/vps/4.3/common/new.sh)
-```
-
-#### Notes
-
-On the server:
-
-* The web root is located at `/var/www/html`
-* The MySQL root password is saved at `/root/.mysql_password`
-* Logs are at `/var/log/apache2`
-
-IMPORTANT:
-
-* Secure your database by running `mysql_secure_installation`
-
-### Get
-
-The [get.sh](https://github.com/chevereto/vps/blob/4.3/common/get.sh) script download and extracts Chevereto in the **current working folder**.
-
-* `cd` into the website project folder (for example `/var/www/html`)
-* Run the following command
-
-```sh
-bash <(curl -s https://raw.githubusercontent.com/chevereto/vps/4.3/common/get.sh)
-```
-
-### Cloudflare remote IP
-
-The [cf-remoteip.sh](https://github.com/chevereto/vps/blob/4.3/common/cf-remoteip.sh) script syncs the known IPs for CloudFlare remote IP. This **must** be used if you are using CloudFlare.
-
-> **Warning**: If you use CloudFlare and not complete this setup your Chevereto installation won't be able to retrieve real visitors IP.
-
-```sh
-bash <(curl -s https://raw.githubusercontent.com/chevereto/vps/4.3/common/cf-remoteip.sh)
-```
-
-* To save the above script in your VPS:
-
-```sh
-curl -f -SOJL \
-    --output-dir /etc/apache2 \
-    https://raw.githubusercontent.com/chevereto/vps/4.3/common/cf-remoteip.sh
-```
-
-* To add the above script to CRON (cron.d) to keep these IP ranges auto updated:
-
-```sh
-cat >/etc/cron.d/cf-remoteip <<EOM
-30 3 * * * /etc/apache2/cf-remoteip.sh >/dev/null 2>&1
-EOM
-```
-
-### HTTPS setup
-
-Run the following command to get automatic renewable HTTPS thanks to certbot. Mind to change `example.com` with the target domain(s).
-
-```sh
-certbot --apache -d example.com
-```
-
-If you are using `www.` subdomain you can add it like this:
+Mind to change `example.com` with the target domain(s):
 
 ```sh
 certbot --apache -d example.com -d www.example.com
 ```
 
-### Wipe leftovers
+### 4. Install
 
-The [wipe-v3-leftovers.sh](https://github.com/chevereto/vps/blob/4.3/common/wipe-v3-leftovers.sh) script removes any previous Chevereto V3 installation leftovers from the current working folder.
-
-```sh
-bash <(curl -s https://raw.githubusercontent.com/chevereto/vps/4.3/common/wipe-v3-leftovers.sh)
-```
+Open your website and continue with [Chevereto Installation](../../application/installing/installation.md).
