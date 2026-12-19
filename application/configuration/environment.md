@@ -336,3 +336,15 @@ Environment variables for configuring the jobs worker.
 | CHEVERETO_SCHEDULER_INTERVAL | 300     |
 
 * `CHEVERETO_SCHEDULER_INTERVAL` is used to define how often (in seconds) the jobs scheduler will check for new jobs to process.
+
+## Updates
+
+Environment variables for configuring the update channel.
+
+| Variable                  | Default |
+| ------------------------- | ------- |
+| CHEVERETO_RELEASE_CHANNEL | latest  |
+
+* `CHEVERETO_RELEASE_CHANNEL` defines the release channel used for update checks and [updates](../installing/updating.md). Use `latest` to follow the newest release or a major version number (e.g., `5`) to stay on that major version. Available since 5.0.2.
+* With the default `latest` channel, installations will be offered new major versions when released. Set `CHEVERETO_RELEASE_CHANNEL=5` to stay on Chevereto 5.
+* An invalid value skips the update check and aborts the updater. A major version older than the installed version is rejected, as downgrades aren't allowed.
